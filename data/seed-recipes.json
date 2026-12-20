@@ -1,0 +1,3536 @@
+{
+ "version": 1,
+ "recipes": [
+  {
+   "id": "pdf-breakfast-potatoes",
+   "title": "Breakfast Potatoes",
+   "source": "YouTube",
+   "url": "",
+   "category": "Breakfast",
+   "tags": [
+    "potatoes",
+    "quick",
+    "vegetarian"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "4 russet potatoes",
+    "1 large onion",
+    "1 tsp salt",
+    "1 tsp paprika",
+    "1 tsp dried parsley",
+    "1 tsp cajun seasoning",
+    "½ tbsp onion powder",
+    "½ tbsp garlic powder",
+    "¼ tsp ground black pepper",
+    "4 tbsp oil",
+    "¼ cup chicken broth or water"
+   ],
+   "steps": [
+    "Peel and slice potatoes (not too thick or thin).",
+    "Cook down onions a little in oil.",
+    "Add potatoes and cook down a little.",
+    "Add seasonings and cook down more.",
+    "Make a bare spot in the pan and add the broth or water.",
+    "Cook until the liquid is gone. Done!"
+   ],
+   "notes": "I make this ALL THE TIME.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-french-breakfast-puffs",
+   "title": "French Breakfast Puffs",
+   "source": "Gramma Cecilia",
+   "url": "",
+   "category": "Breakfast",
+   "tags": [
+    "baking",
+    "sweet",
+    "family"
+   ],
+   "servings": 12,
+   "time": "",
+   "ingredients": [
+    "½ cup sugar",
+    "⅓ cup shortening",
+    "1 egg",
+    "1 ½ cup flour",
+    "1 ½ tsp baking powder",
+    "¼ tsp salt",
+    "¼ tsp grated nutmeg",
+    "½ cup milk",
+    "## Topping",
+    "½ cup sugar",
+    "1 tsp cinnamon",
+    "6 tbsp melted butter"
+   ],
+   "steps": [
+    "Cream sugar, shortening, and egg with a mixer.",
+    "Mix flour, baking powder, salt, and nutmeg in a separate bowl. Add to creamed mixture with milk, beating after each addition.",
+    "Fill muffin pans about ⅔ full.",
+    "Bake at 350F for 20-25 min.",
+    "Combine ½ cup sugar and cinnamon.",
+    "Remove muffins from oven and immediately dip in melted butter and roll in cinnamon/sugar mixture."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-maple-bacon-oven-pancake",
+   "title": "Maple-Bacon Oven Pancake",
+   "source": "Mom",
+   "url": "",
+   "category": "Breakfast",
+   "tags": [
+    "bacon",
+    "baking",
+    "family"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "1 ½ cup Bisquick",
+    "1 tbsp sugar",
+    "2 eggs",
+    "¾ cup milk",
+    "¼ cup maple syrup",
+    "1 ½ cup shredded cheddar",
+    "12 slices bacon"
+   ],
+   "steps": [
+    "Heat oven to 425F.",
+    "Grease a 12x9 baking dish.",
+    "Beat baking mix, sugar, eggs, milk, syrup, and ½ cup cheese with hand beater until smooth. Pour into dish.",
+    "Bake uncovered until a wooden pick inserted in center comes out clean (10-15 min).",
+    "Sprinkle pancake with remaining cheese and bacon.",
+    "Bake uncovered until cheese is melted (3-5 min longer).",
+    "Serve with maple syrup."
+   ],
+   "notes": "Make sure to use cheddar. Colby jack made it taste weird.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-potato-chorizo-burritos",
+   "title": "Potato Chorizo Burritos",
+   "source": "",
+   "url": "",
+   "category": "Breakfast",
+   "tags": [
+    "mexican",
+    "potatoes",
+    "pork"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 sweet onion, diced",
+    "1 chorizo",
+    "5 red potatoes, diced",
+    "shredded cheese",
+    "tortillas",
+    "veggie oil",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Heat veggie oil in a cast iron skillet.",
+    "Add diced potatoes, salt and pepper. Stir often and cook for 2 min on med-high.",
+    "Add diced onion and keep stirring for 2 min.",
+    "Add chorizo, mix thoroughly, cover and cook for 10 min. Lower heat to medium and add a splash of water if needed.",
+    "Serve on warm tortillas with shredded cheese."
+   ],
+   "notes": "Nov 26, 2023\nDec 3, 2023: added black beans, topped with pico and sour cream. Tasty!\nNext time: add sour cream, beans, salsa, cilantro.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-sausage-cheddar-rosemary-breakfast-biscu",
+   "title": "Sausage, Cheddar, Rosemary Breakfast Biscuits",
+   "source": "",
+   "url": "",
+   "category": "Breakfast",
+   "tags": [
+    "baking",
+    "pork",
+    "favorite"
+   ],
+   "servings": 9,
+   "time": "",
+   "ingredients": [
+    "## Biscuits",
+    "1 lb ground sausage",
+    "1 ½ c grated cheddar",
+    "3 sprigs fresh rosemary, finely chopped",
+    "3 c flour",
+    "3 tbsp sugar",
+    "½ tsp fine sea salt",
+    "4 tsp baking powder",
+    "½ tsp cream of tartar",
+    "¾ c COLD butter",
+    "1 egg + 1 egg for egg wash",
+    "1 c whole milk",
+    "## Jalapeño Honey Glaze",
+    "2-3 jalapeños, sliced",
+    "⅓ c honey",
+    "2 tbsp brown sugar",
+    "1 tbsp butter"
+   ],
+   "steps": [
+    "Preheat oven to 450F. Line a baking pan with parchment paper.",
+    "In a large skillet over med-hi heat, brown the sausage. Transfer to a bowl and place in freezer for 10-15 min until cold.",
+    "In a large bowl, combine flour, sugar, salt, baking powder, and cream of tartar. Mix well.",
+    "Grate cold butter directly into flour mixture. Toss until just combined.",
+    "In a small bowl, whisk egg and milk together. Pour into flour and mix until just combined.",
+    "Add cooled sausage, cheddar, and rosemary. Toss until just combined.",
+    "Transfer to a floured surface. Shape into a ½\" rectangle, fold in half, press, then cut 9 biscuits.",
+    "Distribute on baking pan close together. Brush with egg wash and bake 20-25 min.",
+    "Glaze: combine all glaze ingredients in a saucepan over med-hi heat.",
+    "Bring to a boil, then simmer for 5 min.",
+    "Brush on top of biscuits."
+   ],
+   "notes": "Oct '25: holy fuck AMAZING",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-spicy-coconut-chicken-stew-with-corn",
+   "title": "Spicy Coconut Chicken Stew with Corn",
+   "source": "Food & Wine",
+   "url": "",
+   "category": "Soup/Stew",
+   "tags": [
+    "chicken",
+    "spicy",
+    "thai"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "2 tbsp canola oil",
+    "3 shallots, thinly sliced",
+    "2 fresh Thai chiles, thinly sliced",
+    "1 15 oz can unsweetened coconut milk",
+    "½ c chicken stock",
+    "¼ c fresh lime juice",
+    "kosher salt",
+    "pepper",
+    "1 lb shredded chicken",
+    "1 ½ c fresh corn kernels (from 2-3 ears)",
+    "3 c spinach leaves",
+    "1 c basil leaves"
+   ],
+   "steps": [
+    "In a large, deep skillet, heat the oil. Add the shallots and chiles and cook over moderate heat, stirring occasionally, until tender, about 5 min.",
+    "Add the coconut milk, stock, and lime juice and bring just to a simmer. Season generously with salt and pepper.",
+    "Stir in the chicken and corn and cook until hot, 3-5 min.",
+    "Stir in the spinach and simmer until just wilted, then stir in the basil. Transfer to shallow bowls, garnish with basil and serve."
+   ],
+   "notes": "Shallots: used the entire bag, in chunks. Used chili paste instead of chiles. Used 2 cans of coconut milk.\nLime juice: too much! Chicken: 2 chicken breasts, 20 min at 425. Corn: 8 min boiled (caterpillar!).\n31 Oct '21: Too much lime. Added fish sauce + soy sauce + salt + sugar paste. Added a bag of baby bok choy. Lotsa veggies, came out good. Mom could make better.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-pasta-e-fagioli",
+   "title": "Pasta e Fagioli",
+   "source": "Delish",
+   "url": "",
+   "category": "Soup/Stew",
+   "tags": [
+    "pasta",
+    "pork",
+    "beans",
+    "favorite"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "2 tbsp olive oil",
+    "½ lb spicy (or sweet) italian sausage",
+    "1 med yellow onion, finely chopped",
+    "2 med carrots, peeled and finely chopped",
+    "2 stalks celery, finely chopped",
+    "3 cloves garlic, minced",
+    "kosher salt",
+    "ground black pepper",
+    "2 15 oz cans Great Northern beans",
+    "1 15 oz can diced tomatoes",
+    "4 c chicken broth",
+    "2 sprigs rosemary, leaves finely chopped",
+    "1 ½ c ditalini pasta",
+    "freshly grated parmesan",
+    "freshly chopped parsley"
+   ],
+   "steps": [
+    "In a large, deep pot over medium heat, heat oil. Add sausage and cook, breaking up with a wooden spoon, until cooked through, about 5 min. Stir in onion, carrots, and celery and cook until slightly softened, about 5 min.",
+    "Add garlic and cook until fragrant, 1 min more. Season with salt and pepper, then add beans (with their liquid), diced tomatoes, chicken broth, and rosemary. Bring to a boil, then stir in ditalini.",
+    "Reduce heat to medium and cook until pasta is al dente, about 8 min. Taste and adjust seasoning if necessary.",
+    "Serve in bowls garnished with parmesan and parsley."
+   ],
+   "notes": "One of my favs. The celery and herbs make it AMAZING. Used Landolfi sausage.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-best-vegetarian-kale-soup",
+   "title": "Best Vegetarian Kale Soup",
+   "source": "Delish",
+   "url": "",
+   "category": "Soup/Stew",
+   "tags": [
+    "vegetarian",
+    "beans",
+    "kale"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "1 tbsp olive oil",
+    "½ yellow onion, finely chopped",
+    "2 stalks celery, finely chopped",
+    "1 leek, cleaned and thinly sliced (white and pale green parts only)",
+    "3 cloves garlic, minced",
+    "2 tsp thyme, freshly chopped",
+    "½ tsp red pepper flakes",
+    "kosher salt",
+    "ground black pepper",
+    "4 c vegetable broth",
+    "2 c water",
+    "2 15.5 oz cans cannellini beans, drained and rinsed",
+    "½ lemon, juiced",
+    "1 large bunch kale, stems removed, torn into medium pieces",
+    "freshly grated parmesan"
+   ],
+   "steps": [
+    "In a large pot over medium heat, heat oil. Add onion, celery, and leek and cook until slightly soft, 6 min. Add garlic, thyme, and red pepper flakes and cook until fragrant, 1 min more. Season with salt and pepper.",
+    "Add broth, water, and beans and bring to a simmer. Stir occasionally, mashing some beans in the pot to thicken soup. Let simmer 15 min, then stir in lemon juice and kale. Cook until wilted, 3 min.",
+    "Garnish with parmesan before serving."
+   ],
+   "notes": "12.3.23: holy fuck. Used an entire onion + a ton of garlic. Pan-fried kielbasa slices and added with broth.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-roasted-tomato-soup",
+   "title": "Roasted Tomato Soup",
+   "source": "",
+   "url": "",
+   "category": "Soup/Stew",
+   "tags": [
+    "vegetarian-ish",
+    "quick",
+    "favorite"
+   ],
+   "servings": 3,
+   "time": "",
+   "ingredients": [
+    "9 Roma tomatoes, quartered",
+    "1 c cherry tomatoes, whole",
+    "1 onion, roughly chopped",
+    "1 head of garlic, top removed",
+    "1 c chicken broth",
+    "¼ c half and half",
+    "1 tsp dried thyme",
+    "5 fresh basil leaves",
+    "olive oil",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Add tomatoes, onion, and garlic to a baking dish.",
+    "Drizzle with olive oil, thyme, salt and pepper.",
+    "Bake at 400F for 30-40 min (want tomatoes bursting).",
+    "Once cooked, squeeze out the garlic and add everything to a blender.",
+    "Add chicken broth, half and half, basil, and salt/pepper. Blend."
+   ],
+   "notes": "Dec 16, '23: holy fuck, DELICIOUS! Super quick too!",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-italian-penicillin",
+   "title": "Italian Penicillin",
+   "source": "",
+   "url": "",
+   "category": "Soup/Stew",
+   "tags": [
+    "chicken broth",
+    "pasta",
+    "comfort"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "6 c chicken broth",
+    "1 yellow onion, quartered",
+    "2 carrots, peeled and cut in big chunks",
+    "2 celery ribs, in big chunks",
+    "1 parmesan rind (~2 in)",
+    "1 ½ c pastina (tiny pasta)",
+    "grated parm for serving",
+    "salt"
+   ],
+   "steps": [
+    "Combine veggies, broth, rind, and salt. Bring to a boil, then lower and cover. Simmer for 30 min.",
+    "Discard rind. Transfer veggies and a bit of broth to blender and puree. Add back to pot.",
+    "Bring soup to a boil. Add pasta, ~3 min to cook. Remove from heat.",
+    "Taste and adjust if needed."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-pho",
+   "title": "Chicken Pho",
+   "source": "",
+   "url": "",
+   "category": "Soup/Stew",
+   "tags": [
+    "chicken",
+    "vietnamese",
+    "weekend project"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 tbsp oil",
+    "2 onions (halved, skins on)",
+    "5 cm / 2\" piece of ginger (unpeeled, sliced ⅛\")",
+    "2 L water",
+    "1 whole chicken (small)",
+    "1 small bunch coriander/cilantro",
+    "5 star anise pods",
+    "1 cinnamon stick",
+    "4 cloves",
+    "2 tsp fennel seeds",
+    "2 tsp coriander seeds",
+    "8 tsp fish sauce",
+    "6 tsp white sugar",
+    "¾ tsp salt",
+    "rice noodles and mix-ins for serving"
+   ],
+   "steps": [
+    "Toast seasonings.",
+    "Char onions and ginger over high heat for 2 min. Turn and leave for another 2 min.",
+    "Add water and remaining ingredients EXCEPT salt. Bring to a simmer, then lower heat so it's simmering VERY gently with the lid on but cracked. Simmer for 90 min.",
+    "Remove chicken and separate meat from bones/skin/fat. Put the bones and scraps back into the broth and simmer for an additional 30 min.",
+    "Strain broth, add salt, simmer gently.",
+    "Add mix-ins!"
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-mien-ga",
+   "title": "Mien Ga",
+   "source": "",
+   "url": "",
+   "category": "Soup/Stew",
+   "tags": [
+    "chicken",
+    "vietnamese",
+    "noodles"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "6 chicken thighs, bone-in",
+    "1 onion, peeled and halved",
+    "5 green onions, whites/greens separated",
+    "4 carrots",
+    "4 thick slices of ginger, smashed to release",
+    "1 tbsp salt",
+    "2 tbsp chicken powder",
+    "1 tbsp sugar",
+    "1 tsp turmeric",
+    "3 L water",
+    "12 garlic cloves, minced",
+    "½ c neutral oil",
+    "mung bean noodles",
+    "chili crisp, lime, cilantro, sriracha for serving"
+   ],
+   "steps": [
+    "Trim fat from chicken. Combine with carrots, whites of green onions, onion, ginger and water.",
+    "Bring to a boil, scoop out fat, then add seasonings and simmer 30 min - 1 hr.",
+    "While simmering, sauté garlic in oil over low-med heat. Watch carefully and strain once golden. Let dry and crisp, then add back to oil.",
+    "Remove chicken and shred.",
+    "Add noodles and boiling water to a large bowl. After 1-3 min, drain.",
+    "Combine! Add chili crisp, lime, green onions, cilantro, sriracha."
+   ],
+   "notes": "Sep '26: yummy!!!",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-red-curry-wonton-soup",
+   "title": "Red Curry Wonton Soup",
+   "source": "",
+   "url": "",
+   "category": "Soup/Stew",
+   "tags": [
+    "thai",
+    "quick",
+    "easy"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 tbsp vegetable oil",
+    "1 onion, finely chopped",
+    "1 thumb piece ginger, grated",
+    "2 garlic cloves, minced",
+    "4 tbsp red curry paste",
+    "1 can coconut milk",
+    "4 c chicken stock",
+    "1 ½ tbsp caster sugar",
+    "1 tbsp fish sauce",
+    "lime juice, to taste",
+    "frozen wontons",
+    "bok choy"
+   ],
+   "steps": [
+    "Heat vegetable oil in a large pot over medium heat. Add onion, ginger, and garlic and cook for 2-3 min.",
+    "Add the red curry paste and cook for a minute.",
+    "Add the coconut milk, chicken stock, sugar and fish sauce.",
+    "Bring to a boil, then reduce to a simmer for 10 min. Add lime juice, taste and season as desired.",
+    "Boil wontons and bok choy separately, then transfer to a bowl and ladle soup over."
+   ],
+   "notes": "7 Oct '24: relatively quick, super easy, very tasty!",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-sheet-pan-sausage-and-veggies",
+   "title": "Sheet Pan Sausage and Veggies",
+   "source": "Averie Cooks",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "sheet pan",
+    "pork",
+    "quick",
+    "easy"
+   ],
+   "servings": 3,
+   "time": "",
+   "ingredients": [
+    "12 oz precooked sausage or kielbasa",
+    "1 med/lg yellow bell pepper, diced into bite sized pieces",
+    "1 med/lg zucchini, trimmed and sliced into bite sized pieces",
+    "¾ - 1 c cherry or grape tomatoes",
+    "2-3 tbsp olive oil",
+    "1 tbsp dried onion flakes",
+    "1 tbsp smoked paprika",
+    "1 tbsp dried parsley",
+    "1 tbsp dried oregano",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "grated parmesan (optional, for garnish)"
+   ],
+   "steps": [
+    "Preheat oven to 400F. Line a baking sheet with aluminum foil for easier cleanup. Add the sausage, bell pepper, zucchini, tomatoes, and evenly drizzle with olive oil.",
+    "Evenly sprinkle with onion flakes, smoked paprika, parsley, oregano, salt, pepper, and toss with your hands to coat. Scatter vegetables in a flat layer, not piled on top of each other.",
+    "Bake for about 45 min, or until veggies are tender and have as much color as desired. Toss halfway through baking.",
+    "Optionally sprinkle with parmesan and serve immediately."
+   ],
+   "notes": "So good + easy.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-jambalaya",
+   "title": "Jambalaya",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "chicken",
+    "pork",
+    "cajun",
+    "rice"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "1-2 lbs chicken thigh",
+    "1 tbsp olive oil",
+    "2 tsp creole seasoning",
+    "2 tsp garlic powder",
+    "1 tsp black pepper",
+    "1 tsp onion powder",
+    "4-5 sausages, sliced",
+    "3 celery stalks, finely diced",
+    "1 green bell pepper, finely diced",
+    "1 onion, finely diced",
+    "1 jalapeño, finely diced",
+    "garlic, minced",
+    "1.5 c rice",
+    "14 oz crushed tomatoes",
+    "4 c chicken stock",
+    "2 bay leaves",
+    "80 g okra",
+    "parsley for topping"
+   ],
+   "steps": [
+    "Dice chicken and mix with olive oil and spices.",
+    "Cook on med-high heat. Set chicken aside.",
+    "Sear sausage. Set sausage aside.",
+    "Sauté peppers and onions, then add garlic.",
+    "Add rice, tomatoes, stock, and 2 bay leaves.",
+    "Sprinkle with creole seasoning and simmer on low for 25-30 min.",
+    "Add okra chunks and cook for 5 more min.",
+    "Add chicken and sausage back in and mix.",
+    "Top with parsley."
+   ],
+   "notes": "12.26.23: Didn't have okra. Super tasty!!",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-marry-me-chicken",
+   "title": "Marry Me Chicken",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "chicken",
+    "creamy",
+    "italian"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "3 large chicken breasts (boneless, skinless, sliced lengthwise into thin cutlets)",
+    "½ tsp salt",
+    "¼ tsp pepper",
+    "6 tbsp flour",
+    "2 tbsp olive oil",
+    "2 tbsp unsalted butter",
+    "3 cloves garlic, minced",
+    "1 c chicken stock",
+    "1 c heavy cream",
+    "½ c grated parmesan",
+    "1 tsp chili flakes",
+    "¼ tsp oregano",
+    "¼ tsp thyme",
+    "⅓ c sundried tomatoes, chopped",
+    "1 tbsp fresh basil leaves"
+   ],
+   "steps": [
+    "Season chicken with salt and pepper, then dredge in flour and shake off excess.",
+    "In a large skillet, heat olive oil and melt butter on med heat. Swirl pan to coat evenly.",
+    "Brown the chicken for 4-5 min on each side or until golden brown and cooked through. Transfer to plate and set aside.",
+    "Sauté garlic for a minute until fragrant. Add chicken stock and deglaze pan.",
+    "Adjust heat to med-low, add heavy cream and parmesan. Allow sauce to simmer for a couple minutes, then season with chili flakes, thyme, and oregano.",
+    "Season with salt and pepper. Add sundried tomatoes, then chicken, and let simmer/thicken for a few more minutes.",
+    "Garnish with basil."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-piccata",
+   "title": "Chicken Piccata",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "chicken",
+    "lemon",
+    "creamy"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "2 large chicken breasts",
+    "¼ tsp garlic powder",
+    "4 tbsp butter",
+    "¼ cup chicken broth or dry white wine",
+    "1 tbsp lemon juice + zest",
+    "1 tbsp capers, drained",
+    "½ cup heavy whipping cream",
+    "flour for coating",
+    "salt and pepper",
+    "parsley for garnish"
+   ],
+   "steps": [
+    "Slice chicken breasts lengthwise. Season generously with salt, pepper and garlic powder. Coat with flour.",
+    "Add 2 tablespoons of butter and olive oil to a skillet over med-hi heat.",
+    "Once the pan is hot, cook chicken pieces 4-5 min per side until golden. Transfer to a plate.",
+    "Take the pan off heat and add chicken broth, lemon juice, zest, remaining butter, and capers.",
+    "Stir in the cream and return to heat. Once it's bubbling, add chicken back.",
+    "Cook for another 5 min until chicken is cooked through and sauce has reduced.",
+    "Garnish with parsley."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-focaccia-pizza",
+   "title": "Focaccia Pizza",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "vegetarian",
+    "baking",
+    "weekend project"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "4 ½ c flour",
+    "3 tsp kosher salt",
+    "1 ½ tsp instant yeast",
+    "1 ¾ c lukewarm water",
+    "6 tbsp olive oil",
+    "1 14 oz can whole tomatoes",
+    "2 cloves garlic",
+    "1 tsp red wine vinegar",
+    "8 oz shredded mozzarella",
+    "1 oz finely grated parmesan",
+    "4 large basil leaves",
+    "pinch of red pepper flakes",
+    "ricotta (optional)"
+   ],
+   "steps": [
+    "Place 4 ½ c flour, 2 ½ tsp salt, 1 ½ tsp yeast in a large bowl and stir with a wooden spoon to combine. Add 1 ¾ c lukewarm water and 3 tbsp olive oil and stir until no dry flour remains and a shaggy dough forms. Knead in the bowl a few times, sprinkling with a little more flour if needed, until a rough sticky ball of dough forms. Tightly cover with plastic wrap and let rise at room temp for 2 hrs.",
+    "After 2 hrs, the dough will have puffed and doubled in size. Refrigerate the bowl of dough 8-24 hrs.",
+    "Drizzle 2 tbsp olive oil onto a 13x18 in rimmed baking sheet. Remove the dough from the fridge and use your hands to transfer it to the baking sheet. Turn to coat in oil, then gently press and flatten until 1 in thick. Cover loosely with plastic wrap and rest for 10 min.",
+    "Pour the can of whole tomatoes into a fine mesh strainer set over the now-clean large bowl to drain the thin tomato water.",
+    "Uncover the dough and use your fingertips to stretch it to the edges of the baking sheet. If it starts to shrink back, let it rest for a few min, then try again. Cover again and let rest until puffed and slightly risen, about 25 min.",
+    "Arrange a rack in the lower third of the oven and heat to 475F.",
+    "Discard the tomato water and pour the strained tomatoes into the bowl. Carefully crush the tomatoes with hands into bite-sized pieces. Grate or mince 2 garlic cloves and add to the bowl. Add remaining 1 tbsp olive oil, 1 tsp red wine vinegar, ½ tsp salt, and a pinch of red pepper flakes. Stir to combine.",
+    "Gently dimple the dough surface. Sprinkle with mozzarella. Spoon tomato sauce over cheese. Top with ricotta.",
+    "Bake until edges are golden-brown, 17-25 min. Top with parmesan and basil."
+   ],
+   "notes": "Caramelized onions + topped with basil ♡",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-pot-pie",
+   "title": "Chicken Pot Pie",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "chicken",
+    "comfort",
+    "baking"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "2 frozen pie crusts",
+    "1 lb skinless boneless chicken thighs, cubed",
+    "1 cup sliced carrots (about 2)",
+    "½ cup sliced celery",
+    "⅓ cup (5 tbsp) butter",
+    "⅓ cup chopped onion",
+    "1 tsp minced garlic",
+    "⅓ cup flour",
+    "¾ tsp salt",
+    "½ tsp ground black pepper",
+    "1 tsp dried thyme leaves",
+    "1 ¾ cups chicken broth",
+    "⅔ cup half-and-half",
+    "1 cup frozen peas"
+   ],
+   "steps": [
+    "In a large pot, combine chicken, carrots, and celery. Add enough water to cover, then place over med-hi heat. Bring to a boil, then boil for 10 min. Remove from heat, drain, and set aside.",
+    "In a large skillet over med heat, combine butter, onions, and garlic. Cook until onions are translucent.",
+    "Whisk in the flour, salt, pepper, thyme, chicken broth, and half-and-half. Simmer over med-low until thickened.",
+    "Preheat oven to 425F.",
+    "Mix the chicken, veggies, and peas into the gravy, then fill the pie crust. Cover with the other crust.",
+    "Bake for 20 min, then cover edges with foil. Bake another 20 min."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-garlic-butter-crispy-soy-honey-chicken-s",
+   "title": "Garlic Butter Crispy Soy Honey Chicken Sandwiches",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "chicken",
+    "sandwich",
+    "air fryer"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 lb chicken thighs",
+    "1 egg",
+    "flour",
+    "cornflakes/panko breadcrumbs",
+    "butter",
+    "garlic, minced",
+    "soy sauce",
+    "1 tsp brown sugar",
+    "honey",
+    "¼ c water",
+    "mayo",
+    "sriracha",
+    "1 cucumber, sliced",
+    "~¼ red onion, sliced",
+    "olive oil",
+    "parsley",
+    "red pepper flakes",
+    "buns"
+   ],
+   "steps": [
+    "Dredge chicken in flour, then egg, then flakes/crumbs.",
+    "Air fry at 385F for 16 min, flip halfway through.",
+    "In a pan add butter, minced garlic, soy sauce, 1 tsp brown sugar, honey, ¼ c water.",
+    "Reduce down to a thickened sauce and toss the chicken in it.",
+    "Mix mayo and sriracha for the spread.",
+    "Mix cucumber, red onion, olive oil, salt and pepper, grated garlic, parsley, red pepper flakes for the topping."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-cowboy-butter-chicken-sandwiches",
+   "title": "Cowboy Butter Chicken Sandwiches",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "chicken",
+    "sandwich",
+    "air fryer"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 lb chicken thighs",
+    "1 tbsp minced garlic",
+    "1 tbsp parsley",
+    "1 tbsp chives",
+    "1 tbsp thyme",
+    "½ lemon, juiced",
+    "1 tsp dijon mustard",
+    "1 tsp paprika",
+    "1 tsp worcestershire sauce",
+    "1 tsp chili flakes",
+    "6 tbsp mayo",
+    "salt and pepper",
+    "## Cucumber salad",
+    "1 cucumber, sliced",
+    "1 jalapeño, diced",
+    "1 tbsp dill",
+    "1 tbsp parsley",
+    "1 tbsp chili flakes",
+    "1 tbsp red wine vinegar",
+    "1 tbsp soy sauce",
+    "mayo",
+    "buns"
+   ],
+   "steps": [
+    "In a bowl combine garlic, parsley, chives, thyme, lemon, mustard, paprika, worcestershire, chili flakes, mayo, salt and pepper.",
+    "Mix well and set some aside for spreading on the bread.",
+    "Marinate chicken thighs for 1 hr to overnight.",
+    "Air fry at 385F for 16 min, flipping halfway through.",
+    "Mix cucumber, jalapeño, dill, salt, parsley, chili flakes, red wine vinegar, soy sauce, and mayo."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-tendies-and-hot-honey-ranch",
+   "title": "Chicken Tendies and Hot Honey Ranch",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "chicken",
+    "quick",
+    "easy",
+    "dip"
+   ],
+   "servings": 2,
+   "time": "",
+   "ingredients": [
+    "frozen chicken tenders",
+    "## Hot Honey Ranch",
+    "1 c sour cream",
+    "⅔ c hot honey",
+    "2 tbsp garlic chili oil",
+    "4 tbsp ranch seasoning",
+    "4 tbsp freshly chopped dill",
+    "2 tsp red pepper flakes"
+   ],
+   "steps": [
+    "Cook frozen chicken tenders according to the package.",
+    "Mix all dip ingredients together."
+   ],
+   "notes": "Best brand of frozen chicken tendies: still researching.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-blackened-chicken-with-coconut-turmeric-",
+   "title": "Blackened Chicken with Coconut Turmeric Rice",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "chicken",
+    "rice",
+    "one pan",
+    "favorite"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "## Chicken",
+    "1 ½ lbs chicken thighs (4-5)",
+    "¼ tsp cayenne pepper",
+    "1 tbsp garlic powder",
+    "1 tsp ground cumin",
+    "½ tbsp chili powder",
+    "1 tbsp smoked paprika",
+    "2 tbsp tomato chicken bouillon",
+    "1 tsp salt",
+    "leaves from 3 sprigs thyme",
+    "1 tbsp olive oil",
+    "## Rice",
+    "1 ½ c rice, rinsed",
+    "5 garlic cloves, minced",
+    "1 tbsp grated ginger",
+    "½ small onion, chopped",
+    "2 roma tomatoes, diced",
+    "3 sprigs thyme (whole)",
+    "2 c coconut milk",
+    "1 c chicken stock",
+    "1 tbsp garlic powder",
+    "½ tbsp tomato chicken bouillon",
+    "1 ½ tsp turmeric powder"
+   ],
+   "steps": [
+    "In a bowl, combine cayenne, garlic powder, smoked paprika, cumin, chili powder, tomato bouillon, salt, and thyme. Drizzle chicken with olive oil and rub spice mixture all over.",
+    "Heat olive oil in a large skillet over med-hi heat. Add chicken and sear for 3-4 min per side, until browned. Remove and set aside.",
+    "Lower heat to medium and add onion, garlic, and ginger. Cook for 2-3 min until fragrant and translucent.",
+    "Stir in diced tomatoes and cook down 3-4 min.",
+    "Add rinsed rice, stir in garlic powder, turmeric, tomato bouillon, and salt. Toast rice with aromatics 1-2 min.",
+    "Pour in coconut milk and chicken stock. Stir well. Add thyme sprigs.",
+    "Return chicken to pan, cover and bake at 350F for 45 min."
+   ],
+   "notes": "Sep '25: absolutely delish! Stove just got a little too hot with chicken.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-crockpot-pork-roast",
+   "title": "Crockpot Pork Roast",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "pork",
+    "slow cooker",
+    "potatoes"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "2 ½-3 lb boneless pork shoulder or Boston butt",
+    "2 tsp garlic powder",
+    "1 ½ tsp onion powder",
+    "1 ½ tsp dried rosemary",
+    "1 tsp paprika",
+    "½ tsp dried thyme",
+    "2 tsp fine salt",
+    "½ tsp black pepper",
+    "1 tbsp avocado oil",
+    "1 large onion, chopped",
+    "½ c chicken broth",
+    "½ c white wine",
+    "6 garlic cloves, minced",
+    "2 tbsp dijon mustard",
+    "16 oz baby potatoes",
+    "12 oz carrots",
+    "bundle of fresh thyme and rosemary"
+   ],
+   "steps": [
+    "Pat the pork shoulder dry with a paper towel and set aside.",
+    "Place a large cast iron skillet on med-high heat.",
+    "Prepare rub: combine garlic powder, onion powder, rosemary, paprika, thyme, salt and pepper. Rub all over the pork.",
+    "Add oil to skillet and swirl to coat.",
+    "Once oil is hot, place pork in skillet and sear for 2 min each side.",
+    "Place onion at bottom of slow cooker, place pork on top.",
+    "Add broth, wine, and minced garlic to hot skillet to deglaze. Scrape bits off bottom and bring to a boil.",
+    "Reduce heat and simmer for 2 min.",
+    "Stir in mustard. Pour liquid over pork in slow cooker.",
+    "Top with potatoes and carrots. Sprinkle with salt and pepper, add fresh herb bundle.",
+    "Cover and cook on low 8-10 hrs."
+   ],
+   "notes": "~Dec '25: amazing. A little salty but still GREAT.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-pork-chops",
+   "title": "Pork Chops",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "pork",
+    "creamy"
+   ],
+   "servings": 2,
+   "time": "",
+   "ingredients": [
+    "2-4 boneless pork chops",
+    "italian breadcrumbs",
+    "parmesan",
+    "flour and egg",
+    "butter",
+    "4 garlic cloves",
+    "1 big shallot",
+    "fresh rosemary and thyme",
+    "⅓ c sauvignon blanc",
+    "½ c chicken stock",
+    "⅓ c heavy cream",
+    "1 tsp mustard"
+   ],
+   "steps": [
+    "Pat dry pork chops, then dredge in flour, egg, then breadcrumbs + parm.",
+    "Heat pan on hot with butter. Sear pork chops ~1 min per side until golden.",
+    "Bake pork chops at 425F for 14 min on a foil-covered wire rack with a little bit of water in the pan. Rest when done.",
+    "Add some more butter to the pan, then shallots and fresh herbs (rosemary + thyme).",
+    "Add garlic.",
+    "Once garlic is fragrant, deglaze with white wine. Simmer and reduce.",
+    "Add chicken stock and mustard. Simmer and reduce.",
+    "Add heavy cream and reduce."
+   ],
+   "notes": "June 23, 2026: Grant said \"new fave\" ♡",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-smothered-chicken-and-gravy",
+   "title": "Smothered Chicken and Gravy",
+   "source": "",
+   "url": "",
+   "category": "Main",
+   "tags": [
+    "chicken",
+    "comfort",
+    "favorite"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "2 lbs chicken cutlets or breasts (thinner cooks faster)",
+    "4 tbsp olive oil",
+    "2 tbsp butter",
+    "3 tbsp flour",
+    "2 c chicken stock (+1 c water)",
+    "1 onion, diced",
+    "6 garlic cloves, minced",
+    "2 celery stalks, diced",
+    "⅓ c sour cream",
+    "## Poultry seasoning",
+    "½ tsp smoked paprika",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp dried thyme",
+    "½ tsp dried basil",
+    "½ tsp salt",
+    "¼ tsp pepper",
+    "¼ tsp cayenne pepper",
+    "¼ tsp dried sage"
+   ],
+   "steps": [
+    "In a ziploc bag, add chicken with 2 tbsp olive oil and ALL of the poultry seasoning. Then prep veggies.",
+    "In a large skillet over med heat, add 2 tbsp olive oil. Add chicken and cook ~3 min until browned, then flip, reduce heat to low, add 2 tbsp butter and cook until 165F.",
+    "Remove chicken and set aside, covered.",
+    "Over med-low, add diced onions and celery. Sauté 2-3 min until starting to soften.",
+    "Add garlic and cook until fragrant, ~1 min.",
+    "Sprinkle flour + poultry seasoning. Cook for 1-2 min, mixing.",
+    "Pour in chicken stock, deglazing pan. Shred the chicken and add it back.",
+    "It gets thick immediately: add 1 more cup of water and simmer a little.",
+    "Turn off heat, add sour cream and mix.",
+    "Serve with mashed potatoes!"
+   ],
+   "notes": "Oct '26: FUCKING YESSSS. Had 2 batches, took like 30 min total. Make breasts thinner next time.\nNo ratio on the seasoning, just sprinkled all of it. Have Grant make the mashed potatoes. SO GOOD.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-red-curry-lentils",
+   "title": "Red Curry Lentils",
+   "source": "Running on Real Food",
+   "url": "",
+   "category": "Curry",
+   "tags": [
+    "vegetarian",
+    "lentils",
+    "thai"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "2 tbsp olive oil",
+    "½ large white onion, diced",
+    "3 cloves garlic, minced",
+    "½ tbsp fresh ginger, minced",
+    "3 tbsp red curry paste",
+    "14 oz can coconut milk",
+    "1 ½ cups veggie broth",
+    "1 tbsp coconut sugar (or maple syrup)",
+    "3 tbsp soy sauce",
+    "2 cups uncooked red lentils",
+    "3 carrots, chopped",
+    "1 green pepper, diced",
+    "½ medium head of cauliflower, chopped",
+    "lime juice",
+    "rice, cilantro for serving"
+   ],
+   "steps": [
+    "Heat oil in a large pot. Add the onion, garlic, and ginger and cook for 5 min, stirring often. Add a bit of water if the pan starts to dry out.",
+    "Stir in the red curry paste and cook for two more min, stirring.",
+    "Add the rest of the ingredients and simmer lightly for 20 min, stirring occasionally, until veggies and lentils are soft and tender. If it gets too thick add water/stock.",
+    "Serve over rice. Top with cilantro and a squeeze of lime."
+   ],
+   "notes": "10.11.23: cauliflower lentil yellow curry version. Minced 4 cloves garlic + 1 whole onion sliced in oil, sprinkled with turmeric. When onions softened, added globs of curry paste. When mixed, added 4 tsp chicken powder. Added 4 c water + 1 c lentils + 2 sliced potatoes. Covered and boiled for 20 min. Added cauliflower + 2 cans coconut milk, simmered 10-20 min covered. Simmered uncovered and added fish/soy sauce/sugar to taste.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-instant-pot-chicken-paprikash",
+   "title": "Instant Pot Chicken Paprikash",
+   "source": "HappyFoodsTube",
+   "url": "",
+   "category": "Curry",
+   "tags": [
+    "chicken",
+    "instant pot",
+    "creamy"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 lg onion",
+    "2 garlic cloves, minced",
+    "3 tbsp olive oil",
+    "2 lbs skinless chicken thighs, bone in",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp sweet paprika",
+    "1 bay leaf",
+    "1 ½ c chicken stock",
+    "1 c heavy cream",
+    "2 tbsp sour cream",
+    "5 tbsp corn starch",
+    "½ lemon",
+    "mini gnocchi (or dumplings/pasta)"
+   ],
+   "steps": [
+    "Dice the onion and mince the garlic.",
+    "Press SAUTE. Pour olive oil and add onion and garlic. Sauté for a few min, stirring frequently. In 3 min add the chicken thighs. Cook them on both sides for a few min.",
+    "Add salt, pepper, and sweet paprika. Stir everything around with a wooden spoon so the thighs are coated with the seasoning.",
+    "Throw in bay leaf and pour in chicken stock. Close and cook on MANUAL for 5 min.",
+    "After the cycle is finished, wait 10 min before releasing the pressure.",
+    "Press SAUTE and pour in heavy cream, sour cream, and corn starch diluted in a little water.",
+    "Squeeze in juice of ½ lemon.",
+    "Serve with dumplings or pasta of choice (mini gnocchi!)."
+   ],
+   "notes": "Tasty!",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-massaman-curry",
+   "title": "Chicken Massaman Curry",
+   "source": "",
+   "url": "",
+   "category": "Curry",
+   "tags": [
+    "chicken",
+    "thai",
+    "potatoes"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "2 cans coconut milk",
+    "5-6 tbsp massaman curry paste",
+    "3 tbsp palm sugar or brown sugar",
+    "2-3 tbsp tamarind paste",
+    "2-3 tbsp fish sauce",
+    "2 lb chicken thighs",
+    "10.5 oz potatoes, cut in 1 in chunks",
+    "½ large yellow onion, cut in ½ in strips",
+    "¼ c unsalted roasted peanuts",
+    "rice for serving"
+   ],
+   "steps": [
+    "Bring 1 can coconut milk to a boil over med heat.",
+    "Add curry paste and mix well. Stir frequently until coconut oil separates (~5 min).",
+    "Add other can of coconut milk, sugar, tamarind, and fish sauce. Stir and taste, adjust seasoning as needed. Get taste right before adding chicken.",
+    "Add chicken and simmer gently over low heat, partially covered, for 35 min. (Make rice.)",
+    "Add potatoes, onions, and peanuts. If there's not enough liquid to cover, top up with more coconut milk or water. Cook over med heat for 10-15 min until potatoes are fully cooked."
+   ],
+   "notes": "Feb '24: Didn't have tamarind, added molasses/sugar + sriracha.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-yellow-curry",
+   "title": "Chicken Yellow Curry",
+   "source": "",
+   "url": "",
+   "category": "Curry",
+   "tags": [
+    "chicken",
+    "thai",
+    "potatoes"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 tbsp coconut oil",
+    "4 tbsp yellow curry paste",
+    "2 15 oz cans coconut milk",
+    "1-2 c chicken stock",
+    "4 carrots, peeled and sliced into ⅛\" rounds",
+    "4 med potatoes, cut into bite size pieces",
+    "1 yellow onion, sliced into wedges, then halved",
+    "2 chicken breasts, very thinly sliced",
+    "1.5 tsp fish sauce",
+    "¾ tsp salt",
+    "1.5 tsp sugar",
+    "rice for serving"
+   ],
+   "steps": [
+    "In a large pot, heat the coconut oil over med-hi heat.",
+    "Add curry paste to oil and stir-fry until fragrant (~2 min).",
+    "Spoon in the coconut solids and fry with the paste for a minute.",
+    "Stir in the rest of the coconut milk and 1 c chicken stock (add more for a soupier curry).",
+    "Bring to a low boil, then turn down to simmer.",
+    "Stir in the potatoes. Once halfway cooked through, stir in carrots and onions.",
+    "Once carrots are almost fork-tender, add chicken and cook 2-3 min.",
+    "Remove from heat and stir in fish sauce, salt, and sugar."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-enchiladas",
+   "title": "Enchiladas",
+   "source": "college",
+   "url": "",
+   "category": "Mexican",
+   "tags": [
+    "chicken",
+    "baking",
+    "favorite"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "3 tbsp butter",
+    "2 ½ tbsp flour",
+    "28 oz can red enchilada sauce",
+    "3 tbsp chicken broth",
+    "¼ tsp salt",
+    "¼ tsp pepper",
+    "1 tbsp veggie oil",
+    "2 ½ small onions",
+    "4 oz can diced green chiles (drained)",
+    "1 ½ c cooked and shredded chicken (2 chicken breasts)",
+    "1 c sour cream",
+    "4 oz queso fresco, crumbled",
+    "~18 corn tortillas",
+    "8 oz Monterey Jack (shredded)"
+   ],
+   "steps": [
+    "Preheat oven to 350. Coat dish with nonstick spray.",
+    "In a small saucepan over med-high heat melt butter until it foams. Once foaming subsides add flour. Once incorporated add enchilada sauce and chicken broth.",
+    "In another, larger pan over med-high heat add the oil, onion and chiles. Cook until soft and fragrant. Add sour cream and queso fresco. Once incorporated add the shredded chicken. Add salt and pepper as needed.",
+    "Pour enough enchilada sauce to cover the bottom of the casserole dish. Heat up tortillas so they're flexible. Add a spoonful of chicken mixture onto a tortilla, roll up, then place seam side down in the dish. Continue until out of mixture or out of space.",
+    "Dump enchilada sauce on top (use all of it). Bake for 30 min. Sprinkle cheese on top, bake another 5."
+   ],
+   "notes": "Chicken: 2 frozen chicken breasts, 400F, 20 min covered + 25 min uncovered. Original recipe: 1 tbsp butter, 1 tbsp flour, 10 oz sauce, 1 c broth, 1 med onion, flour tortillas.\n7 Jan '22: 1 giant chicken breast, 12 corn tortillas. Accidentally got oaxaca cheese instead.\n20 Feb '22: DELICIOUS\n15 Jan '24: ~1.5 lbs chicken breast tenderloin, oil/salt/pepper 20 min at 450. 2 jalapeños halved and scooped out, ~15 min in toaster oven, then covered with a bowl to steam for 15 min, peeled skin and diced. Subbed sour cream with buttermilk.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-enchilada-casserole",
+   "title": "Chicken Enchilada Casserole",
+   "source": "",
+   "url": "",
+   "category": "Mexican",
+   "tags": [
+    "chicken",
+    "baking",
+    "casserole"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "2 tbsp canola oil",
+    "3 garlic cloves, finely chopped",
+    "1 jalapeño, seeded and finely chopped",
+    "1 large onion, diced",
+    "3 c shredded cooked chicken",
+    "2 4 oz cans diced green chiles",
+    "½ tsp paprika",
+    "kosher salt",
+    "black pepper",
+    "3 10 oz cans enchilada verde sauce",
+    "⅔ c sour cream",
+    "18 corn tortillas, cut in half",
+    "3 c shredded monterey jack"
+   ],
+   "steps": [
+    "Preheat oven to 350F.",
+    "In a large skillet heat oil over med heat. Add the garlic, jalapeño, and onion and sauté until softened (about 3 min).",
+    "Stir in the chicken, green chiles, paprika, salt and pepper. Keep ½ c of enchilada sauce, then add the rest to the skillet.",
+    "Cook until warmed through (1-2 min). Turn off heat and stir in sour cream.",
+    "Spread the reserved enchilada sauce in the bottom of a 9x13 baking dish. Line with tortilla halves. Then spread one third of the chicken mixture, sprinkle with 1 cup cheese, and repeat twice.",
+    "Bake until bubbling and golden brown, 30-35 min. Let rest 10 min."
+   ],
+   "notes": "June 2025: 2 large chicken breasts, 2 jalapeños in toaster oven, 1 can chiles, 2 cans enchilada sauce. Used Polish chicken ceramic.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-taquitos",
+   "title": "Chicken Taquitos",
+   "source": "",
+   "url": "",
+   "category": "Mexican",
+   "tags": [
+    "chicken",
+    "leftovers",
+    "air fryer",
+    "quick"
+   ],
+   "servings": 3,
+   "time": "",
+   "ingredients": [
+    "leftover rotisserie chicken",
+    "1 onion",
+    "half a block of queso fresco",
+    "sour cream",
+    "lime juice",
+    "tajin",
+    "shredded monterey jack",
+    "corn tortillas"
+   ],
+   "steps": [
+    "In a pan on med heat combine chicken, onion, queso fresco, and sour cream (season with lime juice and tajin).",
+    "Heat up tortillas (on stove or in microwave).",
+    "Fill tortillas with chicken mix and shredded cheese.",
+    "Roll taquito and close with a toothpick.",
+    "Place 4 taquitos in air fryer, spray with oil.",
+    "Bake at 400F for 5 min."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-sriracha-chicken-quesadillas",
+   "title": "Sriracha Chicken Quesadillas",
+   "source": "",
+   "url": "",
+   "category": "Mexican",
+   "tags": [
+    "chicken",
+    "quick",
+    "easy"
+   ],
+   "servings": 3,
+   "time": "",
+   "ingredients": [
+    "2 c shredded rotisserie chicken",
+    "⅛ c sriracha",
+    "2 tbsp sour cream",
+    "2 c shredded cheese",
+    "flour tortillas"
+   ],
+   "steps": [
+    "In a large bowl combine everything.",
+    "Fill tortillas and cook in a pan until crispy and melty. Enjoy!"
+   ],
+   "notes": "Chicken option: 3 breasts on top of 1 onion sliced thinly with olive oil + salt + pepper, 450F at 40 min.\nOR: shredded chicken, chopped onions, crumbled queso fresco, tajin. Once crispy + melty, add sour cream, cilantro, + salsa verde.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-carnitas",
+   "title": "Carnitas",
+   "source": "",
+   "url": "",
+   "category": "Mexican",
+   "tags": [
+    "pork",
+    "instant pot"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "3 lb skinless boneless pork shoulder (Boston butt), cut into 2\" pieces",
+    "2 jalapeños, cut in half lengthwise, stems removed",
+    "4 large garlic cloves",
+    "1 tbsp kosher salt",
+    "1 tsp dried oregano",
+    "1 tsp ground black pepper",
+    "1 tsp coriander",
+    "1 tsp ground cumin"
+   ],
+   "steps": [
+    "Place pork, jalapeños, garlic, salt, oregano, pepper, coriander, and cumin in Instant Pot. Toss until well combined. Seal lid and cook on high 35 min.",
+    "Release pressure manually. Using a slotted spoon, transfer pork to a large bowl. Fish out jalapeños and garlic and discard. Shred meat. Pour liquid over meat and toss to combine.",
+    "Transfer shredded pork to a large nonstick skillet over high heat and cook, undisturbed, until underside is well browned, about 5 min. Toss and continue to cook, tossing occasionally, until some of the edges are caramelized and crisp, 5-7 min longer. Using a slotted spoon, transfer to a paper towel-lined baking sheet. Cover with foil to keep warm and moist."
+   ],
+   "notes": "Substituted 2 chipotle peppers in adobo sauce. Added some salsa verde for more liquid.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-burrito-bowl",
+   "title": "Chicken Burrito Bowl",
+   "source": "",
+   "url": "",
+   "category": "Mexican",
+   "tags": [
+    "chicken",
+    "rice",
+    "bowl",
+    "meal prep"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "## Chicken",
+    "1 lb chicken breasts",
+    "2 tbsp olive oil",
+    "1 tsp chili powder",
+    "½ tsp ground cumin",
+    "½ tsp smoked paprika",
+    "½ tsp onion powder",
+    "½ tsp garlic powder",
+    "¾ tsp salt",
+    "¼ tsp pepper",
+    "1 tsp brown sugar",
+    "1 lime, juice + zest",
+    "## Sides",
+    "rice (see Gramma Cecilia's Mexican Rice)",
+    "black beans",
+    "salsa verde (see Dad's recipe)",
+    "## Toppings",
+    "diced onion",
+    "cilantro",
+    "sour cream",
+    "queso fresco"
+   ],
+   "steps": [
+    "Whisk together marinade ingredients, then add to chicken in a ziploc.",
+    "Marinate at least 30 min at room temp or overnight in fridge (bring to room temp before cooking).",
+    "Heat a large skillet over med-hi heat (I used cast iron). Once very hot add chicken, cover, and DO NOT touch for 5 min.",
+    "Turn chicken, repeat until cooked through (I did 1 breast at a time), then transfer to cutting board and cover.",
+    "Combine!"
+   ],
+   "notes": "Beans: ask Kelly how to doctor.\nJune 9, 2025: 4 chicken thighs, ~1 hr marinade, cooked 2 at a time in skillet, 5 min each side.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-kimchi-udon-with-scallions",
+   "title": "Kimchi Udon with Scallions",
+   "source": "Mom's cooking magazine",
+   "url": "",
+   "category": "Asian",
+   "tags": [
+    "noodles",
+    "korean",
+    "quick"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "5 tbsp unsalted butter",
+    "1 cup finely chopped kimchi",
+    "⅓ cup kimchi juice",
+    "2 tbsp gochujang",
+    "½ cup chicken broth",
+    "1 lb fresh or frozen udon noodles",
+    "salt",
+    "3 scallions, white and pale green parts only, thinly sliced",
+    "1 tbsp toasted sesame seeds"
+   ],
+   "steps": [
+    "Melt 2 tbsp butter in a large skillet over medium heat. Add kimchi and cook, stirring, until softened, about 3 min.",
+    "Add kimchi juice, gochujang, and broth and bring to a simmer.",
+    "Cook udon in boiling salted water according to the package, then drain.",
+    "Add udon and remaining butter to the skillet and toss until the sauce coats the noodles. Season with salt.",
+    "Top with scallions and sesame seeds."
+   ],
+   "notes": "The original page had no steps, so these steps were filled in. The recipe called for 4 large egg yolks (crossed out).",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-vietnamese-chicken-skewers",
+   "title": "Vietnamese Chicken Skewers",
+   "source": "IG",
+   "url": "",
+   "category": "Asian",
+   "tags": [
+    "chicken",
+    "air fryer",
+    "meal prep"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "2 lb chicken thighs",
+    "2 tbsp fish sauce",
+    "2 tbsp soy sauce",
+    "2 tbsp sesame oil",
+    "1 tbsp dark soy sauce",
+    "4 tbsp brown sugar",
+    "1 tbsp garlic powder",
+    "1 tbsp onion powder"
+   ],
+   "steps": [
+    "Mix marinade and chicken.",
+    "Soak wooden skewers in water for 20 min.",
+    "Skewer chicken.",
+    "Bake in air fryer for 20 min at 350F. Flip halfway and baste."
+   ],
+   "notes": "1 Jan '23: only 1.4 lbs chicken, worked out. Meal prepped 5 meals. Made 4 skewers (more wouldn't fit in air fryer). Next time ½ the marinade.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-crispy-pork-spring-rolls",
+   "title": "Crispy Pork Spring Rolls",
+   "source": "",
+   "url": "",
+   "category": "Asian",
+   "tags": [
+    "pork",
+    "vietnamese",
+    "fresh"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 tsp Better Than Bouillon",
+    "1 lb ground pork",
+    "2 tbsp fish sauce",
+    "5-6 tbsp brown sugar",
+    "4 garlic cloves, minced (for pork mix)",
+    "3 garlic cloves, minced (for sauté)",
+    "4-5 stalks green onions, chopped",
+    "2 tsp grated ginger",
+    "3 tsp red pepper flakes",
+    "boiled rice noodles",
+    "rice paper wrappers",
+    "romaine lettuce",
+    "carrots, julienned"
+   ],
+   "steps": [
+    "Mix everything for the pork into a bowl and set aside.",
+    "Sauté pepper flakes and garlic until fragrant.",
+    "Add in pork, press firmly into pan.",
+    "Let cook and crisp up. Make sure the pan is hot enough to caramelize the sugar.",
+    "Flip and break apart pork, keep cooking until desired crispiness.",
+    "Serve in spring rolls with noodles, lettuce, and carrots and enjoy."
+   ],
+   "notes": "So tasty! Taste best fresh, not as good cold.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-teriyaki-salmon-rice-bowl",
+   "title": "Teriyaki Salmon Rice Bowl",
+   "source": "",
+   "url": "",
+   "category": "Asian",
+   "tags": [
+    "fish",
+    "rice",
+    "bowl",
+    "quick"
+   ],
+   "servings": 1,
+   "time": "",
+   "ingredients": [
+    "6 oz salmon fillet",
+    "1 tbsp teriyaki sauce",
+    "¾ c rice",
+    "1 tbsp mayo",
+    "1 tbsp sriracha",
+    "1 tbsp soy sauce",
+    "sesame seeds",
+    "mini cucumbers",
+    "avocado"
+   ],
+   "steps": [
+    "Top salmon with teriyaki sauce. Bake at 400F for 15 min.",
+    "Cook rice.",
+    "Add ¾ c rice, salmon, mayo, sriracha, and soy sauce to a bowl and mix.",
+    "Top with sesame seeds, mini cucumbers, and avocado."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-miso-glazed-salmon",
+   "title": "Miso Glazed Salmon",
+   "source": "",
+   "url": "",
+   "category": "Asian",
+   "tags": [
+    "fish",
+    "quick",
+    "favorite"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "2 lb salmon, sliced into four filets",
+    "salt and pepper",
+    "¼ c miso paste",
+    "2 tbsp soy sauce",
+    "1 tbsp brown sugar",
+    "1 tbsp rice vinegar",
+    "1 tsp sesame oil",
+    "chopped green onions and sesame seeds"
+   ],
+   "steps": [
+    "Salt and pepper the salmon.",
+    "In a small bowl, combine the remaining ingredients.",
+    "In a med bowl, add salmon to marinade (reserve 1 tbsp). Let marinate for 1-3 hrs.",
+    "Preheat oven to 375F.",
+    "In a large skillet, add salmon skin down. Bake 12-15 min.",
+    "Brush with reserved marinade, then broil on high for 1-2 min."
+   ],
+   "notes": "Oct '25: Tasty! I was short on time so I cut one salmon chunk into 4 and tossed in a ziploc with marinade for 1 hr. Used extra marinade to pan fry frozen edamame and served with rice!\nAugust '26: covered salmon filet with soy-gochujang marinade, then oven 375F in skillet 14 min, then 4 min broil. Served with rice, avocado, cucumbers, frozen shelled edamame, splash of tamari and sesame oil + chili crisp!",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-vietnamese-ginger-chicken",
+   "title": "Vietnamese Ginger Chicken",
+   "source": "",
+   "url": "",
+   "category": "Asian",
+   "tags": [
+    "chicken",
+    "vietnamese",
+    "quick"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "2 lb skinless chicken thigh",
+    "3 tbsp fish sauce",
+    "3 tbsp vegetable oil",
+    "¼ c brown sugar",
+    "⅓ c ginger (finely julienned)",
+    "2 shallots (halved, then finely sliced)",
+    "½ c boiling water"
+   ],
+   "steps": [
+    "Toss chicken with fish sauce then set aside. Can marinate overnight.",
+    "Use a large nonstick pan. Mix oil and sugar in the cold pan, then turn onto med-hi heat. As soon as sugar is melted, remove the pan from the stove, then carefully add the chicken. Add ginger and shallots, toss briefly. The caramel may harden; it's ok, it'll re-melt.",
+    "Put the pan back on the stove and stir until chicken changes from pink to white all over, but not browned, not cooked through.",
+    "Add water, stir, bring to a simmer. Simmer very rapidly (med-hi or hi heat) for 10-12 min, until the liquid reduces right down to a glaze. Stir every now and then while watery, then once it's reduced to a glaze, toss regularly to get nice color on the chicken."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-katsu-rice-bowl",
+   "title": "Chicken Katsu Rice Bowl",
+   "source": "",
+   "url": "",
+   "category": "Asian",
+   "tags": [
+    "chicken",
+    "rice",
+    "bowl"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "## Chicken",
+    "2 boneless chicken breasts, sliced in half horizontally",
+    "⅔ c + 2 tbsp tamari or soy sauce",
+    "1 tbsp toasted sesame oil",
+    "1 tbsp honey",
+    "2 tsp grated ginger",
+    "2 tbsp chopped green onions",
+    "1 tsp + 3 tbsp sesame seeds",
+    "1 c panko",
+    "## Misc",
+    "chili flakes",
+    "1 bag frozen shelled edamame",
+    "3-4 c rice, cooked",
+    "cucumber",
+    "avocado",
+    "## Spicy Mayo",
+    "⅓ c olive oil mayo",
+    "1-2 tbsp sriracha",
+    "2 tsp soy sauce",
+    "1 tsp honey"
+   ],
+   "steps": [
+    "In a bowl combine ⅔ c soy sauce, sesame oil, honey, ginger, green onion, 1 tsp sesame seeds, and chili flakes.",
+    "Marinate chicken at least 10 min.",
+    "Place panko and 3 tbsp sesame seeds in a bowl. Dredge chicken through, pressing hard to pound crumbs in.",
+    "Heat a few tbsp oil in a large skillet over med-hi heat. Add chicken and cook until golden brown, 3-4 min per side.",
+    "Rest chicken on cutting board.",
+    "Add edamame to skillet, cook until thawed, then add 2 tbsp soy sauce. Cook another min, then pull from heat.",
+    "Make spicy mayo.",
+    "Combine!"
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-french-onion-miso-beans",
+   "title": "French Onion Miso Beans",
+   "source": "",
+   "url": "",
+   "category": "Asian",
+   "tags": [
+    "vegetarian-ish",
+    "beans",
+    "cozy"
+   ],
+   "servings": 2,
+   "time": "",
+   "ingredients": [
+    "2 large white onions",
+    "1 can butter beans",
+    "4 cloves garlic",
+    "1 bay leaf",
+    "1 tbsp miso",
+    "500 mL beef stock",
+    "parsley and crusty bread for serving"
+   ],
+   "steps": [
+    "Slice the onions and sweat them down with salt and oil on low-med heat until they caramelize (~1 hr).",
+    "Add the garlic about 5 min before onions are done.",
+    "Mix miso paste and beef stock paste with a splash of hot water.",
+    "Deglaze pan with miso/beef mix.",
+    "Add the remaining water and drained beans.",
+    "Let simmer on low heat for 5-10 min.",
+    "Serve with parsley and crusty bread."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-northern-hunglay-pork-curry-gkaeng-hungl",
+   "title": "Northern Hunglay Pork Curry (Gkaeng Hunglay)",
+   "source": "Kasma Loha-unchit, thaifoodandtravel.com",
+   "url": "",
+   "category": "Asian",
+   "tags": [
+    "pork",
+    "thai",
+    "curry",
+    "weekend project"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "2 ½ lbs fatty pork (pork belly or shoulder), cut into 2-inch chunks",
+    "2 tbsp black soy sauce (the semi-sweet kind)",
+    "3 tbsp peanut oil",
+    "1 ½ - 2 cups water, or unsalted pork or chicken stock",
+    "¼ cup finely slivered ginger",
+    "3 shallots, cut in half and crushed",
+    "¼ cup garlic cloves, peeled and crushed whole",
+    "¼ cup unsalted roasted peanuts (optional)",
+    "2-3 tbsp tamarind juice",
+    "2-3 tsp palm sugar, to taste",
+    "fish sauce, to taste",
+    "## Chili Paste",
+    "10-20 dried red chilies (or Japones), seeded and soaked, then minced",
+    "½ stalk lemongrass, sliced thin and minced (about 2 tbsp)",
+    "1 tbsp minced galangal",
+    "1 tsp minced fresh turmeric",
+    "8 cloves garlic, chopped",
+    "3 shallots, chopped",
+    "1 tsp sea salt",
+    "1 tbsp gkabpi shrimp paste",
+    "1 tbsp hunglay curry powder (can use regular curry powder)"
+   ],
+   "steps": [
+    "Sprinkle black soy sauce over the pork chunks, knead well into the pork and let sit 15-20 min. Meanwhile, pound the chili paste ingredients in a heavy stone mortar to a well-blended paste.",
+    "Mix the paste with the pork, making sure all pieces are well coated. Marinate at least half an hour before cooking.",
+    "Heat a wok until smoking hot. Swirl in the oil and wait 15-20 seconds. Add the marinated meat and sear/brown a few minutes until firm and no longer pink. (No stir fry: deglaze with water.)",
+    "Transfer to a pot for stewing and add 1 ½ cups water. Bring to a boil over high heat, then reduce to low and simmer covered for 45 min.",
+    "Add ginger, crushed shallots and garlic cloves and peanuts. Simmer another 45 min to 1 hr, until most of the liquid has cooked away and the pork is very tender. The sauce should be thick and rich. If watery, finish uncovered over medium-high heat to reduce. (If it dries out, add a little more water.)",
+    "Season with tamarind, palm sugar, and fish sauce to taste."
+   ],
+   "notes": "Yummy! Not super hot. Sweet balance. Don't trim the fat off; must be fatty. Used 0.8 lb pork belly + 1.5 lb pork shoulder.\nUsing pork belly: ~2-2.5 hrs, pork skin takes a while to cook.\nOnline cheat for the paste: 4 tbsp red curry paste, 2 tbsp garam masala, splash of black soy.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-cajun-chicken-and-broccoli-alfredo",
+   "title": "Cajun Chicken and Broccoli Alfredo",
+   "source": "",
+   "url": "",
+   "category": "Pasta",
+   "tags": [
+    "chicken",
+    "cajun",
+    "one pot",
+    "creamy"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1.5 lbs boneless skinless chicken breasts (thinly sliced and chopped)",
+    "3 tbsp cajun seasoning",
+    "1 tbsp olive oil",
+    "1 red bell pepper (thinly sliced)",
+    "1 orange bell pepper (thinly sliced)",
+    "1 yellow bell pepper (thinly sliced)",
+    "2 cups broccoli florets",
+    "½ large yellow onion (diced)",
+    "2 cloves garlic (minced)",
+    "8 oz spaghetti (broken in half)",
+    "2 c half and half",
+    "2.5 c chicken broth",
+    "½ tsp salt",
+    "½ c parmesan cheese blend",
+    "## Cajun seasoning",
+    "3 tbsp smoked paprika",
+    "1.5 tbsp salt",
+    "2 tbsp garlic powder",
+    "1 tbsp onion powder",
+    "1 tbsp dried oregano",
+    "1 tbsp cayenne pepper",
+    "1 tsp ground black pepper"
+   ],
+   "steps": [
+    "Add sliced and chopped chicken to a large mixing bowl and top with 3 tbsp cajun seasoning. Mix to coat all sides.",
+    "In a deep skillet or dutch oven with high sides, heat the olive oil over med-hi heat. Add the chicken and cook until golden brown and cooked through, approx 5 min. Transfer chicken to a plate and set aside.",
+    "Add the peppers, broccoli, onion, and garlic to the same skillet and sauté until softened.",
+    "Pour in half and half and chicken broth with veggies. Add 1-2 tsp cajun seasoning.",
+    "Break spaghetti in half and add to pot in a criss cross. Press down so they're submerged.",
+    "Bring to a boil, reduce heat to low. Cover and simmer for 10-15 min or until pasta is cooked, stirring often.",
+    "Once pasta is cooked add cheese and mix to melt. Simmer 3-5 min.",
+    "Add cooked chicken back and stir. Simmer for 3-5 min."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-sheet-pan-feta-and-gnocchi",
+   "title": "Sheet Pan Feta and Gnocchi",
+   "source": "",
+   "url": "",
+   "category": "Pasta",
+   "tags": [
+    "sheet pan",
+    "easy",
+    "pork"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "2 lbs gnocchi",
+    "2 lbs cherry tomatoes",
+    "1 ring smoked beef sausage",
+    "2-4 chicken sausage links",
+    "8 oz block feta cheese, cubed",
+    "¼ c olive oil",
+    "2 tbsp white wine",
+    "2 tbsp honey",
+    "2 tsp dried oregano",
+    "¼ tsp crushed red pepper",
+    "4 cloves garlic, minced",
+    "½ yellow onion, chopped"
+   ],
+   "steps": [
+    "Preheat oven to 425. Cover a baking sheet with foil.",
+    "Slice sausage, chop onion, cube feta, mince garlic.",
+    "Pour all ingredients on sheet pan and toss to combine.",
+    "Bake for 30 min until sausage is crisp, tomatoes are blistered, and feta is golden.",
+    "Stir to combine!"
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-pumpkin-orzo-with-spicy-sausage-and-kale",
+   "title": "Pumpkin Orzo with Spicy Sausage and Kale",
+   "source": "",
+   "url": "",
+   "category": "Pasta",
+   "tags": [
+    "pork",
+    "one pan",
+    "fall",
+    "kale"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 tsp salt",
+    "1 tsp dried thyme",
+    "½ tsp black pepper",
+    "½ tsp dried rosemary",
+    "1 tbsp olive oil",
+    "1 lb spicy italian pork sausage",
+    "2 c roughly chopped kale",
+    "1 med shallot, minced (~2)",
+    "4 garlic cloves, minced (~6!)",
+    "1 c orzo",
+    "2 c chicken broth",
+    "¾ c coconut milk (~½ can, 13.5 oz)",
+    "⅓ c pumpkin puree",
+    "grated parm"
+   ],
+   "steps": [
+    "Combine salt, thyme, black pepper, and rosemary and set aside.",
+    "Heat oil over med heat in a large, deep lidded skillet. Once oil is shimmering, add sausage and cook. Stir and break up until no pink remains, 6-8 min. Stir in the kale and keep cooking/stirring until sausage is crisp and kale is wilted, ~5 more min. Remove all and set aside.",
+    "Add shallot and garlic, stir constantly for 1 min. Stir in spice mix and keep cooking until fragrant, another minute. Add orzo and mix.",
+    "Pour in chicken broth and mix crusties off bottom. Add in coconut milk and pumpkin puree.",
+    "Turn heat to med-hi, bring to a boil. Reduce heat to low, cover skillet and cook until orzo is al dente (12-16 min), stirring 1-2x to prevent sticking.",
+    "Add back sausage and kale.",
+    "Serve with grated parmesan."
+   ],
+   "notes": "Sep 13, 2025: So good! Didn't have rosemary, did 2 tsp rosemary salt rub.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-one-pot-baked-mac-n-cheese",
+   "title": "One Pot Baked Mac n Cheese",
+   "source": "",
+   "url": "",
+   "category": "Pasta",
+   "tags": [
+    "chicken",
+    "one pot",
+    "comfort",
+    "broccoli"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 tbsp olive oil",
+    "1 lb skinless chicken breast fillets",
+    "3 tbsp butter",
+    "2 garlic cloves, minced",
+    "1 small onion, finely chopped",
+    "4 tbsp flour",
+    "2 ½ c milk",
+    "1 c water",
+    "1 tsp salt, black pepper",
+    "2 c macaroni pasta",
+    "1 large head of broccoli",
+    "1 ½ - 2 c grated cheese",
+    "¼ c panko",
+    "2 tbsp parmesan"
+   ],
+   "steps": [
+    "Preheat oven to 350F.",
+    "Heat oil in a deep heavy-based skillet or dutch oven on high heat. Add chicken and cook until just cooked. Move to a bowl.",
+    "Reduce heat to med and melt butter. Add garlic and onion and sauté for 5 min. Add flour and cook for 1 min.",
+    "Pour in half the milk and whisk it into the flour/butter mixture as it melts. It should thicken quickly, ~30 s.",
+    "Pour the remaining milk in, whisking constantly. Then add water, salt, and pepper.",
+    "Turn heat to med-high and cook, whisking occasionally, for 3-5 min until you start to see steam.",
+    "Add macaroni and chicken. Stir, then top with broccoli.",
+    "Cover and bake for 20 min.",
+    "Remove from oven and switch to broil-high.",
+    "Remove lid and stir. Sprinkle with panko and parmesan.",
+    "Broil for 5 min.",
+    "Rest for 5 min to thicken."
+   ],
+   "notes": "March '26: Marinated chicken (2 breasts sliced in ½) in blackened chicken rub. Deglazed with a splash of white wine. Used cavatappi noodles. Added a splash of heavy cream. Used 1 bag of cheddar/gruyère, not enough, needed more. Panko burned: less time or lower heat next time.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-bacon-and-asparagus-pasta",
+   "title": "Bacon and Asparagus Pasta",
+   "source": "",
+   "url": "",
+   "category": "Pasta",
+   "tags": [
+    "pork",
+    "quick",
+    "easy"
+   ],
+   "servings": 3,
+   "time": "",
+   "ingredients": [
+    "6 pieces of bacon",
+    "12 pieces of asparagus",
+    "½ c frozen peas",
+    "3-4 c bowtie pasta",
+    "⅓ c reserved pasta water",
+    "¾ c shredded parm",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Bring a large pot of salted water to a boil.",
+    "In a skillet, cook bacon. Remove from heat and dice.",
+    "Remove excess bacon fat.",
+    "Trim asparagus into thirds, add to skillet with salt and pepper.",
+    "Cook noodles al dente and save some pasta water.",
+    "Once asparagus is cooked (5 min), add cooked noodles, bacon, frozen peas, parm, and pasta water.",
+    "Mix everything and let simmer for a couple min."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-spaghetti",
+   "title": "Spaghetti",
+   "source": "",
+   "url": "",
+   "category": "Pasta",
+   "tags": [
+    "pork",
+    "one pot",
+    "easy"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 lb italian sausage",
+    "28 oz San Marzano whole peeled tomatoes",
+    "32 oz chicken broth",
+    "1 c heavy cream",
+    "1 lb spaghetti noodles",
+    "1 tbsp minced onion",
+    "1 tbsp dried basil",
+    "salt, pepper, garlic powder"
+   ],
+   "steps": [
+    "Cook sausage like normal. Add seasonings, tomatoes, broth, cream, and noodles.",
+    "Bring to a boil and reduce to a simmer, covered, for 20-25 min."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-crunchy-spiced-cucumber-salad",
+   "title": "Crunchy Spiced Cucumber Salad",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "vegetarian",
+    "quick",
+    "side"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "## Cucumbers",
+    "5-6 mini cucumbers, quartered lengthwise",
+    "1 tbsp salt",
+    "1 ½ tsp red pepper flakes",
+    "1 ½ tsp oregano",
+    "1 ½ tsp sesame seeds",
+    "1 ½ tsp cumin",
+    "1 tbsp olive oil",
+    "## Whipped Ricotta and Feta",
+    "4 oz ricotta",
+    "4 oz feta",
+    "½ lemon, zested",
+    "¼ c fresh dill",
+    "¼ c greek yogurt",
+    "salt/pepper",
+    "chives, dill, pine nuts, and honey for topping"
+   ],
+   "steps": [
+    "Add cucumbers and salt to a bowl and sit for 15 min, then drain, rinse, and pat dry.",
+    "Add spices and oil, toss to combine.",
+    "Make whipped ricotta and feta: combine all ingredients in a food processor or a blender.",
+    "Serve together and top with chives, dill, pine nuts, and honey."
+   ],
+   "notes": "1.1.24: beautiful, delish, so easy!",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-maroulosalata-greek-lettuce-salad",
+   "title": "Maroulosalata (Greek Lettuce Salad)",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "vegetarian",
+    "greek",
+    "side"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "## Salad",
+    "2 hearts of romaine",
+    "4 green onions",
+    "½ bunch dill",
+    "½ bunch mint",
+    "½ cup crumbled feta",
+    "## Dressing",
+    "juice of 1 large lemon (only use ½ lemon)",
+    "kosher salt",
+    "½ tsp dried oregano",
+    "⅓ c olive oil"
+   ],
+   "steps": [
+    "Trim and finely chop the romaine, green onions (both white and green parts), dill, and mint leaves.",
+    "Add lemon juice, a large pinch of kosher salt, and oregano. Whisk to combine, add in olive oil.",
+    "Combine everything."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-broccoli-slaw",
+   "title": "Broccoli Slaw",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "vegetarian",
+    "side",
+    "make ahead"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "1 lb broccoli with stems (2-3 small heads)",
+    "1 bunch green onions, thinly sliced",
+    "½ c loosely packed parsley leaves, coarsely chopped",
+    "1 c golden raisins",
+    "1 c shelled sunflower seeds",
+    "1 c mayo",
+    "2 tbsp apple cider vinegar",
+    "2 tbsp coarse ground mustard",
+    "¼ tsp sea salt",
+    "¼ tsp pepper"
+   ],
+   "steps": [
+    "Remove the broccoli florets from the larger stems and cut into smaller pieces. Remove the woodiest part of the stem, usually ½ inch from the bottom. Using a veggie peeler, peel away the thick tough outer layer of the stems, then grate or slice into small matchsticks.",
+    "Add onions, parsley, raisins, sunflower seeds, and broccoli and toss to mix.",
+    "In a separate bowl stir the mayo, vinegar, mustard, salt and pepper.",
+    "Taste, adjust, and mix as needed!"
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-kale-date-salad",
+   "title": "Kale Date Salad",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "vegetarian",
+    "kale",
+    "favorite"
+   ],
+   "servings": 3,
+   "time": "",
+   "ingredients": [
+    "1 head kale, shredded",
+    "⅓ c chopped dates",
+    "1 c chopped cucumber",
+    "1 ripe avocado, cubed",
+    "½ c pickled onions",
+    "¼ c chopped walnuts",
+    "½ c crumbled feta",
+    "cherry tomatoes",
+    "## Pickled Red Onions",
+    "1 red onion, thinly sliced",
+    "¾ c apple cider vinegar",
+    "¼ c water",
+    "1 tsp salt",
+    "1-2 tbsp sugar",
+    "## Dressing",
+    "olive oil",
+    "bit of ground mustard",
+    "splash of red wine vinegar",
+    "dash of maple syrup",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Pickled onions: simmer vinegar, water, salt, and sugar.",
+    "Stuff onion into a jar.",
+    "Pour hot mix over onions.",
+    "Let cool, then store in fridge.",
+    "Dressing: whisk olive oil, a bit of ground mustard, a splash of red wine vinegar, a dash of maple syrup, salt and pepper, and a bit of water.",
+    "Assemble."
+   ],
+   "notes": "~Feb '24: so tasty!\nJan '26: dude I make this all the time.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-creamy-goat-cheese-and-arugula-farro-sal",
+   "title": "Creamy Goat Cheese and Arugula Farro Salad",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "vegetarian",
+    "grain bowl",
+    "meal prep"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 c pearled farro",
+    "2 c veggie broth",
+    "½ c crumbled goat cheese (entire small log)",
+    "1 tbsp olive oil",
+    "2 tbsp fresh lemon juice",
+    "2 c arugula",
+    "1 c fresh corn kernels (4 cobs, roasted in skillet)",
+    "1 c halved grape tomatoes",
+    "1 green onion, sliced",
+    "2 tbsp fresh basil"
+   ],
+   "steps": [
+    "In a med saucepan, combine farro and broth and bring to a boil. Cover with a lid, reduce heat to low and simmer. Cook for 20 min or until farro is tender. Drain broth and return farro to pan.",
+    "Add crumbled goat cheese and stir. Add olive oil and lemon juice. Season with salt and pepper.",
+    "Add corn to pan and mix. (Store this separate from other parts.)",
+    "Combine with arugula, tomatoes, green onions, and basil."
+   ],
+   "notes": "Feb '24: really good and quite filling!",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chicken-shawarma-salad",
+   "title": "Chicken Shawarma Salad",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "chicken",
+    "mediterranean",
+    "meal prep"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "## Chicken",
+    "1 lb boneless skinless chicken thighs",
+    "2 tbsp olive oil",
+    "2 tsp ground turmeric",
+    "2 tsp cumin",
+    "1 tsp cinnamon",
+    "1 tsp garlic powder",
+    "½ tsp black pepper",
+    "## Salad",
+    "5 persian cucumbers",
+    "1 c baby tomatoes, halved",
+    "½ red onion, finely sliced",
+    "3 dill pickles, chopped",
+    "1 bunch mint, chopped",
+    "kale",
+    "pickled red onions",
+    "feta",
+    "## Dressing",
+    "½ c greek yogurt",
+    "⅓ c tahini",
+    "¼ c olive oil",
+    "¼ c lemon juice (1 lemon)",
+    "2 cloves garlic",
+    "1 tsp salt",
+    "honey or maple syrup (optional)"
+   ],
+   "steps": [
+    "Season chicken and coat well.",
+    "Add olive oil to a skillet over med heat.",
+    "Once skillet is hot, add chicken. Cook until fully cooked through, then remove from heat and cover.",
+    "Chop and slice all ingredients. Blend the dressing.",
+    "Combine!"
+   ],
+   "notes": "Jan '25: Skip the crispy rice, not necessary. Dressing is tasty! Insanely good when warm. Added kale, pickled red onions, and feta.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-grilled-chicken-kale-salad",
+   "title": "Grilled Chicken Kale Salad",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "chicken",
+    "kale",
+    "meal prep"
+   ],
+   "servings": 3,
+   "time": "",
+   "ingredients": [
+    "## Chicken",
+    "1 lb boneless skinless chicken breasts",
+    "2 tbsp olive oil",
+    "1 tsp paprika",
+    "½ tsp cumin",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "juice from 1 lemon",
+    "2 cloves garlic, crushed",
+    "## Salad",
+    "10 oz bagged kale",
+    "1 avocado, cubed",
+    "⅓ c dried cranberries",
+    "⅓ c pumpkin seeds",
+    "## Dressing",
+    "¼ c tahini",
+    "2 tbsp soy sauce",
+    "1 tbsp chili garlic sauce",
+    "1 tsp honey",
+    "juice from ½ lemon",
+    "1 clove garlic",
+    "pinch salt",
+    "4-5 tbsp water",
+    "1 Chobani (greek yogurt)"
+   ],
+   "steps": [
+    "Season chicken and coat well.",
+    "Add olive oil to a skillet over med heat.",
+    "Once skillet is hot, add chicken. Cook until fully cooked through (3-5 min per side), then remove from heat and cover.",
+    "Chop and slice all ingredients. Whisk the dressing.",
+    "Combine!"
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-sheet-pan-warm-kale-salad",
+   "title": "Sheet Pan Warm Kale Salad",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "pork",
+    "sheet pan",
+    "fall",
+    "favorite"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "## Salad",
+    "1 med butternut squash (chopped in ½ inch pieces)",
+    "1 small red onion (thinly sliced)",
+    "1 tbsp olive oil",
+    "1 lb mild ground italian sausage (I used sweet)",
+    "1 bunch kale (stems removed, chopped)",
+    "⅓ c dried cranberries",
+    "⅓ c pistachios, coarsely chopped",
+    "1 c feta cheese (crumbled)",
+    "## Dressing",
+    "¼ c olive oil",
+    "3 tbsp maple syrup",
+    "2 tbsp apple cider vinegar",
+    "1 tbsp dijon mustard",
+    "3 cloves garlic",
+    "½ tsp salt",
+    "½ tsp pepper"
+   ],
+   "steps": [
+    "Preheat oven to 425F.",
+    "Split squash in half, remove seeds, chop into ½ inch pieces (I left the skin on).",
+    "Toss squash, red onion, olive oil, salt, and pepper in pan.",
+    "Bake for 20 min (I mixed halfway through).",
+    "Cook sausage on med heat until browned (I added red pepper flakes).",
+    "Combine dressing ingredients and blend.",
+    "Add kale and cooked sausage to sheet pan, and ¼ of the dressing. Toss well.",
+    "Bake for 15 min.",
+    "Add remaining dressing and feta!"
+   ],
+   "notes": "Mar '25: holy fuck this is SO GOOD.\nApr '25: I didn't bake down the kale. I added the squash mix on top of fresh kale, microwaved ~1 min. Added pistachios this time and HOLY HELL.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-cilantro-lime-chicken-and-kale",
+   "title": "Cilantro Lime Chicken and Kale",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "chicken",
+    "kale",
+    "meal prep"
+   ],
+   "servings": 3,
+   "time": "",
+   "ingredients": [
+    "## Chicken",
+    "~3 chicken thighs",
+    "1 packet zesty lime seasoning",
+    "oil",
+    "## Dressing",
+    "1 bunch cilantro",
+    "2 minced garlic cloves",
+    "2 limes, juiced",
+    "dash of maple syrup",
+    "½ tsp ground coriander",
+    "½ tsp sea salt",
+    "½ c olive oil",
+    "1 Chobani plain greek yogurt",
+    "## Pickled Red Onions",
+    "1 med red onion, thinly sliced",
+    "¾ c apple cider vinegar",
+    "¼ c water",
+    "1 tsp salt",
+    "1-2 tbsp sugar",
+    "## Salad",
+    "kale"
+   ],
+   "steps": [
+    "Combine thighs and seasoning in a gallon ziploc, mix thoroughly, leave for ~30 min.",
+    "Heat up oil in skillet (med-high).",
+    "Add thighs and cover, cook 5 min.",
+    "Flip, cover and cook for 5 min. Check temp.",
+    "Once ready, transfer to container and cover with foil. Don't cut for at least 10 min.",
+    "Dressing: add everything to blender and adjust as needed!",
+    "Pickled onions: simmer vinegar, water, salt, sugar. Stuff onion into a jar, pour hot mix over onions. Let cool, then store in fridge.",
+    "Assemble over kale."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-grilled-chicken-and-corn-caesar",
+   "title": "Grilled Chicken and Corn Caesar",
+   "source": "",
+   "url": "",
+   "category": "Salad",
+   "tags": [
+    "chicken",
+    "grill",
+    "summer"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1.5 lbs chicken breasts",
+    "1 heart of romaine lettuce",
+    "1-2 avocados",
+    "croutons",
+    "4 corn cobs",
+    "shredded parm",
+    "½ onion",
+    "bbq sauce",
+    "balsamic glaze",
+    "caesar dressing"
+   ],
+   "steps": [
+    "Marinate chicken with bbq + balsamic, 30 min to overnight.",
+    "Grill corn cobs ~10 min, flipping to equally char.",
+    "Have Grant grill the chicken.",
+    "Combine!"
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-roasted-carrots",
+   "title": "Roasted Carrots",
+   "source": "Hello Fresh",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "vegetarian",
+    "side",
+    "easy"
+   ],
+   "servings": 2,
+   "time": "",
+   "ingredients": [
+    "2+ carrots, peeled and sliced into strips",
+    "olive oil",
+    "salt and pepper",
+    "honey, thyme, parsley (or see notes for other combos)"
+   ],
+   "steps": [
+    "Adjust rack to top position and preheat to 425.",
+    "Toss carrots with a large drizzle of olive oil and spices.",
+    "Roast on top rack until tender, 20-25 min."
+   ],
+   "notes": "Spice options: salt and pepper / honey + dried oregano, cumin, thyme, sprinkle with feta / honey + chili powder, pinch of cinnamon, pinch of cayenne / honey + thyme, parsley, salt, pepper (TASTY!)\n29 May '22: fuck organic carrots. They shrivel up and disappear.\n1 Jan '23: carrots from the asian market are big and chonky.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-air-fryer-brussel-sprouts",
+   "title": "Air Fryer Brussel Sprouts",
+   "source": "",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "vegetarian",
+    "side",
+    "air fryer",
+    "quick"
+   ],
+   "servings": 2,
+   "time": "",
+   "ingredients": [
+    "1 lb brussel sprouts",
+    "olive oil",
+    "salt and pepper",
+    "3 cloves garlic, sliced"
+   ],
+   "steps": [
+    "Trim and halve brussels.",
+    "Mix in a bowl with olive oil and seasonings (sit for ~10 min).",
+    "Preheat air fryer to 375.",
+    "Cook for 5 min, shake and add garlic, cook another 5."
+   ],
+   "notes": "Jan '25 modification: olive oil + salt, air fry 10 min. Sauce: grated ginger, minced garlic, soy sauce, honey, toasted sesame oil, chili garlic sauce, rice vinegar.\nJun '25: olive oil, balsamic vinegar, salt + pepper, 10 min.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-boursin-cauliflower",
+   "title": "Boursin Cauliflower",
+   "source": "Kelly",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "vegetarian",
+    "side",
+    "creamy"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 large head of cauliflower (~4 cups), not frozen",
+    "2 packages boursin cheese (whichever flavor you prefer)",
+    "extra virgin olive oil",
+    "salt",
+    "pepper",
+    "garlic powder",
+    "½ cup water",
+    "½ cup heavy cream"
+   ],
+   "steps": [
+    "Preheat oven to 400.",
+    "Cut florets off of the head of cauliflower.",
+    "Place in a baking dish and drizzle with olive oil.",
+    "In the center of the dish, make a space for the round of boursin cheese.",
+    "Add ½ cup of water to the dish.",
+    "Sprinkle with salt, pepper, and garlic powder.",
+    "Bake for 35-40 min, stirring around 25 min to mix well.",
+    "If you'd like it extra creamy, add ½ cup of heavy cream or extra boursin cheese."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-jalape-o-poppers",
+   "title": "Jalapeño Poppers",
+   "source": "",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "appetizer",
+    "pork",
+    "air fryer"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "4 big jalapeños",
+    "1 package goat cheese",
+    "8 strips of bacon",
+    "fig jam",
+    "honey (spicy)"
+   ],
+   "steps": [
+    "Halve and core jalapeños. Fill with goat cheese and top with fig jam, wrap with bacon.",
+    "Air fry at 380 for 9 min, or bake in the oven.",
+    "Drizzle with spicy honey."
+   ],
+   "notes": "Baking in the oven: I like this better. Takes longer but bacon cooks better.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-tomato-jam",
+   "title": "Tomato Jam",
+   "source": "Kelly",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "condiment",
+    "make ahead"
+   ],
+   "servings": 8,
+   "time": "",
+   "ingredients": [
+    "8 oz jar sun-dried tomatoes (drained and chopped)",
+    "½ onion, thinly sliced",
+    "1 clove garlic, minced",
+    "2 tbsp sugar",
+    "¼ cup red wine vinegar",
+    "1 cup water",
+    "½ cup chicken broth",
+    "1 tsp thyme",
+    "½ tsp salt",
+    "½ tsp black pepper"
+   ],
+   "steps": [
+    "Place a medium saucepan over med heat. Add chopped tomatoes, 1 tbsp reserved sun-dried tomato oil, onion, and garlic.",
+    "Stir and cook until onions are soft and beginning to brown at edges.",
+    "Add the sugar, vinegar, water, chicken broth, thyme, salt, and pepper. Bring to a boil, reduce heat and simmer covered for 30 min.",
+    "Remove the cover and continue simmering until most of the liquid is reduced and it's about jam consistency.",
+    "Remove from heat to cool."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-caramelized-onion-garlic-bread",
+   "title": "Caramelized Onion Garlic Bread",
+   "source": "IG",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "vegetarian",
+    "bread",
+    "make ahead"
+   ],
+   "servings": 6,
+   "time": "",
+   "ingredients": [
+    "1 loaf bread",
+    "½ cup butter (softened)",
+    "½ pack parsley leaves (chopped)",
+    "2 yellow onions",
+    "4-5 garlic heads",
+    "salt and pepper",
+    "½ cup parmesan (shredded)",
+    "olive oil"
+   ],
+   "steps": [
+    "Slice onions and sauté on medium to low heat for 1-2 h until fully caramelized (~45 min on med-high).",
+    "Cut the head of garlic, drizzle with olive oil, add salt and pepper, then wrap in aluminum foil and bake for 1 hr at 400F.",
+    "Mush butter and onions and garlic together, add parsley and mix well.",
+    "Spread evenly on sliced bread, add parmesan, bake until golden."
+   ],
+   "notes": "Dec '22: holy fuck TASTY. Froze half down because it makes a lot.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-mexican-rice",
+   "title": "Mexican Rice",
+   "source": "Gramma Cecilia",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "rice",
+    "side",
+    "family"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "1 c rice",
+    "¼ c chopped medium onion",
+    "2 whole garlic cloves",
+    "¼ c chopped tomatoes",
+    "1 tsp salt",
+    "½ cube caldo de pollo",
+    "2 c water",
+    "1 ½ tbsp oil"
+   ],
+   "steps": [
+    "Sauté rice in 1 ½ tbsp oil until slightly golden brown.",
+    "Add onion and garlic, sauté a few more min.",
+    "Add tomatoes, water, salt, and caldo de pollo.",
+    "Boil for 20 min.",
+    "Cover, lower heat, cook for 5-10 min.",
+    "Turn off heat and let rice keep cooking."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-gamja-jorim-korean-potatoes",
+   "title": "Gamja Jorim (Korean Potatoes)",
+   "source": "",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "vegetarian-ish",
+    "korean",
+    "potatoes",
+    "side"
+   ],
+   "servings": 4,
+   "time": "",
+   "ingredients": [
+    "2 tbsp grapeseed oil",
+    "1 lb baby potatoes, halved",
+    "kosher salt",
+    "1 med yellow onion, diced",
+    "4 cloves garlic, minced",
+    "1 c chicken broth",
+    "¼ c soy sauce",
+    "1 tbsp rice wine vinegar",
+    "3 tsp corn syrup or honey",
+    "2 tsp gochugaru",
+    "1 carrot, finely diced",
+    "2 tsp toasted sesame oil",
+    "1 green onion, thinly sliced",
+    "sesame seeds"
+   ],
+   "steps": [
+    "In a large skillet over med heat, heat oil. Add potatoes, season with salt, and let cook until a golden crust develops (8-10 min). Add onion and garlic and stir until garlic is golden (2-3 min).",
+    "Add broth, soy sauce, vinegar, honey, and gochugaru. Bring to a simmer and cook for 8 min.",
+    "Add carrots, then keep cooking until liquid has reduced to a sticky sauce (4 min).",
+    "Remove from heat, add sesame oil and green onions. Garnish with sesame seeds."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-dad-s-salsa-verde",
+   "title": "Dad's Salsa Verde",
+   "source": "Dad",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "salsa",
+    "mexican",
+    "make ahead",
+    "family"
+   ],
+   "servings": 8,
+   "time": "",
+   "ingredients": [
+    "3-6 tomatillos, without wrappers",
+    "¼-½ white onion",
+    "2-3 green onions",
+    "2-3 cloves garlic",
+    "2 serranos (or 1 jalapeño with seeds, 1 serrano with seeds, 1 poblano without seeds)",
+    "cumin seed",
+    "salt",
+    "½-1 packet sazón Goya",
+    "1 tsp Knorr tomato chicken powder",
+    "1 bunch cilantro, roots cut off"
+   ],
+   "steps": [
+    "Boil 3 quarts salted water (2 tbsp salt per quart) + 1 tbsp cumin seed.",
+    "Par-boil tomatillos, green onions, white onion, garlic, and serranos for 10 min. (Pull the peppers and onions out after ~5 min; leave tomatillos in, still firm, another 5-10 min, don't want them too squishy.)",
+    "Let cool until you can peel the tomatillos.",
+    "Add everything to a blender with ¼ cumin seed and salted water as needed. Start blending without the seasonings (except cumin) and judge the water level, then add seasonings, blend and cool down.",
+    "Once good, add a handful of cilantro tops (maybe also stems). Taste test and add more salt."
+   ],
+   "notes": "Dad added everything all at once. Water never actually got to a boil.\n1 batch with Dad: 6 tomatillos, ½ white onion, 3 green onions, 3 cloves garlic, 1 packet sazón. 1 qt water, 2 tbsp salt, ½ tsp cumin seed. Added ¼ tsp more salt.\nApr '25: first time with overripe 6 tomatillos, 2 serranos and 1 jalapeño = quite hot but super good!\nApr '25: second time with not ripe 8 tomatillos, 2 serranos and poorly fragrant cilantro. OK but no heat.\nJun 30, 2025: watched Dad.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-no-knead-bread",
+   "title": "No Knead Bread",
+   "source": "",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "bread",
+    "baking",
+    "vegetarian"
+   ],
+   "servings": 8,
+   "time": "",
+   "ingredients": [
+    "3 c flour",
+    "2 tsp instant yeast",
+    "2 tsp kosher salt",
+    "1 ½ c warm tap water (<130F)"
+   ],
+   "steps": [
+    "Mix flour, yeast, and salt in a large bowl.",
+    "Add water and mix until incorporated.",
+    "Cover with cling wrap, leave in oven (OFF) with a pot of boiling water inside. Rises for 2-3 hr.",
+    "Put dutch oven with lid in oven, preheat to 450F 30 min prior to baking.",
+    "Sprinkle work surface with flour, scrape dough out of bowl.",
+    "Shape dough into a round.",
+    "Transfer to parchment paper.",
+    "Place in dutch oven.",
+    "Bake 30 min covered, 12 min uncovered. Cool on rack 10 min."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-banana-bread-amber-s-tried-and-true",
+   "title": "Banana Bread (Amber's Tried and True)",
+   "source": "",
+   "url": "",
+   "category": "Sides",
+   "tags": [
+    "baking",
+    "sweet",
+    "favorite"
+   ],
+   "servings": 10,
+   "time": "",
+   "ingredients": [
+    "5 small ripe bananas (or 4 big bananas)",
+    "½ c butter",
+    "½ c brown sugar",
+    "¼ c sugar",
+    "2 eggs",
+    "splash of sour cream",
+    "1 tsp vanilla extract",
+    "1 tsp cinnamon",
+    "2 c flour",
+    "1 tsp baking soda",
+    "½ tsp salt",
+    "handful walnuts",
+    "handful choccy chips (Grant prefers mini)"
+   ],
+   "steps": [
+    "Preheat oven to 350, spray loaf pan.",
+    "Mash bananas, some chunks are ok. (If not ripe yet, mash with 1 egg yolk, leave at room temp 30 min, then proceed.)",
+    "Add butter and mix until combined. (If feeling fancy, take 10 min to brown the butter.)",
+    "Add sugars and mix.",
+    "Add vanilla, cinnamon, sour cream, and eggs and mix.",
+    "Add walnuts and choccy chips.",
+    "Combine dry ingredients in a separate bowl.",
+    "Fold dry ingredients in, mix until JUST combined.",
+    "Pour into loaf pan and bake ~70 min (until chopstick comes out dry)."
+   ],
+   "notes": "Original attempt: ½ c butter, 3 ripe bananas, 2 eggs, 1 tsp vanilla, 2 c flour, 1 c sugar, 1 tsp baking soda, ½ tsp salt, ½ tsp cinnamon. Bake 45-55 min. Basically Lara's recipe, except she does ¼ tsp salt, ¾ white + brown sugar (50/50), 2 ⅓ c bananas (~4). She said to fold in flour + DON'T OVERMIX.\nSep 5, 2025: bananas were spotty. Took much longer than 45 min. Took <2 days to eat by myself.\nSep 2025: 4 bananas + squirt of sour cream, ½ sugar, ½ brown sugar, added walnuts to wet, fold in dry, bake 65 min.\nSep 7, 2025 (Reddit recipe with oil, nutmeg, baking powder, sour cream): bananas were completely brown. Don't like as much, too dense.\nOct 2025: 4 yellow bananas mashed with 1 egg yolk for 30 min, then proceed with recipe, baked 70 min.\nCinnamon roll swirl idea: ½ c brown sugar, 2 tsp cinnamon, 2 tbsp melted butter, 1 tbsp olive oil, 2 tbsp flour, pinch of salt. Frosting: 5 oz cream cheese, 4 tbsp butter softened, ½ c powdered sugar, 1 tsp vanilla bean paste.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-brown-butter-pecan-cookies",
+   "title": "Brown Butter Pecan Cookies",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "baking",
+    "cookies"
+   ],
+   "servings": 16,
+   "time": "",
+   "ingredients": [
+    "## Buttered Pecans",
+    "1 ¼ c pecan halves, finely chopped",
+    "3 tbsp butter",
+    "## Cookies",
+    "2 ½ c flour",
+    "1 tbsp cornstarch",
+    "¾ tsp salt",
+    "½ tsp cinnamon",
+    "1 tsp baking soda",
+    "8 oz butter, melted until browned",
+    "1 c dark brown sugar",
+    "½ c sugar",
+    "1 tbsp vanilla extract",
+    "2 large eggs + 1 egg yolk, at room temp",
+    "16 pecan halves for decoration"
+   ],
+   "steps": [
+    "Melt butter in a large skillet over med heat. Add chopped pecans and cook, stirring occasionally, for 4-5 min or until lightly toasted.",
+    "In a large bowl combine flour, cornstarch, salt, cinnamon, and baking soda. Whisk well.",
+    "In a small saucepan over med heat, melt butter. BROWN IT BABY.",
+    "Once browned, add to a large mixing bowl.",
+    "Add both sugars to butter and mix well.",
+    "Add vanilla and eggs, one at a time. Mix until just combined.",
+    "Fold in flour mix.",
+    "Fold in buttered pecans.",
+    "Cover bowl and refrigerate for 4 hrs.",
+    "Bake for 9 min at 375F."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-brown-butter-pumpkin-oatmeal-cookies",
+   "title": "Brown Butter Pumpkin Oatmeal Cookies",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "baking",
+    "cookies",
+    "fall"
+   ],
+   "servings": 24,
+   "time": "",
+   "ingredients": [
+    "## Cookies",
+    "1 ¼ c canned pumpkin",
+    "1 c unsalted butter",
+    "2 c old fashioned whole rolled oats",
+    "1 ⅔ c flour, spooned and leveled",
+    "1 tsp baking soda",
+    "½ tsp salt",
+    "1 ½ tsp cinnamon",
+    "2 tsp pumpkin pie spice",
+    "1 c sugar",
+    "⅔ c packed brown sugar",
+    "1 egg yolk, room temp",
+    "2 tsp vanilla",
+    "## Glaze",
+    "¼ c unsalted butter (quickly brown while first batch bakes)",
+    "1 ½ c powdered sugar",
+    "3 tbsp milk",
+    "¼ tsp vanilla",
+    "pumpkin pie spice for sprinkling"
+   ],
+   "steps": [
+    "Blot the pumpkin: line a bowl with paper towels. Place puree in bowl, cover and press down with more paper towels.",
+    "Brown butter: place cookie butter in a skillet at med heat. Stir constantly until browned (~10 min).",
+    "Preheat oven to 350F.",
+    "In a medium bowl, combine dry ingredients (oats, flour, baking soda, salt, cinnamon, pumpkin spice).",
+    "In a large bowl, combine brown butter and sugars. Add vanilla and mix. Add egg yolk and mix. Add pumpkin puree and mix.",
+    "Add half of dry ingredients, fold in. Add other half, fold in until just combined.",
+    "Bake cookies 14 min. Let rest on cookie pan for 8 min, then dip in glaze, sprinkle with pumpkin pie spice, and move to cooling rack."
+   ],
+   "notes": "Sep 28, 2025: oh lordy, smells so good! They're like fall flavored clouds! (1 can + leftover in fridge. I had ~1 ¼ c oats.)",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-strawberry-cheesecake-bars",
+   "title": "Strawberry Cheesecake Bars",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "baking",
+    "sweet",
+    "summer"
+   ],
+   "servings": 9,
+   "time": "",
+   "ingredients": [
+    "## Crust",
+    "1 ½ c finely ground graham cracker crumbs (12 crackers)",
+    "6 tbsp unsalted butter, melted",
+    "¼ c sugar",
+    "¼ tsp kosher salt",
+    "## Strawberry Topping",
+    "3 c trimmed and chopped strawberries",
+    "¼ c sugar",
+    "2 tbsp lemon juice",
+    "1 tbsp cornstarch",
+    "## Cream Cheese Filling",
+    "2 8 oz cream cheese, room temp",
+    "2 large eggs",
+    "⅓ c sugar",
+    "1 tsp vanilla",
+    "¼ tsp salt",
+    "## Crumble Topping",
+    "¾ c flour",
+    "¼ c brown sugar",
+    "¼ tsp cinnamon",
+    "¼ tsp salt",
+    "5 tbsp unsalted butter, melted"
+   ],
+   "steps": [
+    "Preheat oven to 350. Lightly oil a 9x9 baking pan with cooking spray. Line bottom with parchment and lightly coat with cooking spray.",
+    "In a med bowl, mix crushed crackers, butter, sugar, and salt until mixture resembles wet sand and holds together.",
+    "Scrape mixture into prepared pan. Press into an even layer on bottom and sides of pan.",
+    "Bake crust until golden brown, 12 min. Transfer pan to a wire rack and let cool.",
+    "In a med saucepan over med-high heat, cook strawberries, sugar, lemon juice, and cornstarch. Smash berries to release juices until mixture comes to a boil. Continue to boil, stirring occasionally, until thickened, 5-7 min. Let cool slightly while making filling.",
+    "In a large bowl, using a handheld mixer on med-hi speed, beat cream cheese, eggs, sugar, vanilla, and salt until smooth.",
+    "In a med bowl, whisk flour, brown sugar, cinnamon, and salt. Add butter and stir until a crumbly dough forms. Spread cream cheese filling over crust. Carefully dollop strawberry topping over cream cheese filling. Crumble topping over.",
+    "Bake until puffed and just set in center (~35 min). Transfer to a wire rack and cool completely. Refrigerate until well chilled (~1 hr).",
+    "Lift bars and transfer to a cutting board. Slice into squares and top with halved strawberries."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-chessmen-banana-pudding",
+   "title": "Chessmen Banana Pudding",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "no bake",
+    "sweet",
+    "crowd"
+   ],
+   "servings": 12,
+   "time": "",
+   "ingredients": [
+    "2 bags (7 oz) Pepperidge Farm Chessmen butter cookies",
+    "3 bananas, sliced",
+    "8 oz cream cheese",
+    "14 oz can sweetened condensed milk",
+    "2 c milk",
+    "2 small boxes (3.4 oz) pudding mix (1 French vanilla, 1 banana cream)",
+    "8 oz Cool Whip, thawed"
+   ],
+   "steps": [
+    "Line a 13x9 inch pan with Chessmen cookies. Layer sliced bananas on top.",
+    "Using a hand mixer, cream together cream cheese and sweetened condensed milk until smooth.",
+    "Slowly add in milk, mixing well. Add both boxes of pudding mix and blend for 2-3 min until thick.",
+    "Refrigerate 10-15 min. Blend in Cool Whip.",
+    "Pour pudding mixture over bananas and top with cookies."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-the-best-cinnamon-rolls-in-the-entire-wo",
+   "title": "The Best Cinnamon Rolls in the Entire World",
+   "source": "Ambitious Kitchen",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "baking",
+    "breakfast",
+    "weekend project"
+   ],
+   "servings": 9,
+   "time": "",
+   "ingredients": [
+    "## Dough",
+    "¾ cup warm milk",
+    "2 ¼ tsp quick rise or active yeast",
+    "¼ cup sugar",
+    "1 egg + 1 yolk at room temp",
+    "¾ cup butter, melted",
+    "3 cups bread flour",
+    "¾ tsp salt",
+    "## Filling",
+    "⅔ cup brown sugar",
+    "1 ½ tbsp cinnamon",
+    "¼ cup butter, softened",
+    "## Cream Cheese Frosting",
+    "4 oz cream cheese, softened",
+    "4 tbsp butter, softened",
+    "¾ cup powdered sugar",
+    "½ tsp vanilla extract",
+    "milk, to thin a bit"
+   ],
+   "steps": [
+    "Warm milk to ~110F. Microwave for 40-45 s. Transfer to bowl of an electric mixer. Sprinkle yeast on top. Add in sugar, egg, egg yolk, and melted butter. Mix until well combined. Next stir in flour and salt with a wooden spoon until a dough begins to form.",
+    "Place dough hook on stand mixer and knead on medium speed for 8 min. Should form a nice ball and be slightly sticky. Can use hands to knead for 8-10 min on a well-floured surface.",
+    "Transfer dough ball to a well-oiled bowl, cover with plastic wrap and a warm towel. Allow dough to rise for 1-1 ½ hours, or until doubled in size.",
+    "Transfer to a well-floured surface and roll out into a 14x9 inch rectangle. Spread softened butter over dough, leaving a ¼ inch margin at the far side.",
+    "In a small bowl, mix brown sugar and cinnamon. Sprinkle over the buttered dough, then rub the mixture into the butter.",
+    "Tightly roll dough up, starting from the 9 in side, and place seam side down. Cut off ends of dough.",
+    "Cut into 1 inch sections. Should get 9 large pieces.",
+    "Place rolls in a greased 9x9 baking pan. Cover with plastic wrap and a warm towel and let rise again for 30-45 min. (Can put in fridge: next day, room temp 30-45 min.)",
+    "Preheat oven to 350F. Bake for 20-25 min or until just slightly golden brown on edges. Cool 5-10 min before frosting.",
+    "Frosting: using an electric mixer, combine cream cheese, butter, powdered sugar, and vanilla extract."
+   ],
+   "notes": "27 Feb '22: HOLY FUCK. Yeast probs bad (used leftover starter, was morning so not very active) but still turned out tasty! Dough didn't double, oh well.\nNext time: make in evening, get butter + eggs out early to get to room temp.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-brown-butter-upside-down-pear-cake",
+   "title": "Brown Butter Upside Down Pear Cake",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "baking",
+    "cake",
+    "fall"
+   ],
+   "servings": 8,
+   "time": "",
+   "ingredients": [
+    "## Pear Layer",
+    "2 Bosc pears, cut into ½ in slices",
+    "6 tbsp unsalted butter",
+    "⅓ c maple syrup",
+    "¼ c granulated sugar",
+    "4 sprigs rosemary",
+    "## Cake Layer",
+    "8 tbsp unsalted butter",
+    "1 ½ c flour",
+    "1 ½ tsp baking powder",
+    "1 tsp cinnamon",
+    "½ tsp ground ginger",
+    "1 tsp salt",
+    "¾ c sugar",
+    "½ c brown sugar",
+    "2 eggs",
+    "1 tsp vanilla",
+    "⅓ c milk"
+   ],
+   "steps": [
+    "Brown 8 tbsp of butter.",
+    "Line a 9 in cake pan with parchment paper and spray with oil. Layer down pears in a spiral.",
+    "Maple rosemary sauce: melt 6 tbsp butter. Turn heat to high and add maple syrup, ¼ c sugar, and rosemary. Bring to a boil and cook for 3 min until frothy and caramelized. Remove rosemary and immediately pour over pears.",
+    "Preheat to 350.",
+    "Mix together flour, baking powder, cinnamon, ginger, salt.",
+    "In a separate bowl mix together cooled brown butter, sugar, brown sugar, eggs, vanilla, and milk.",
+    "Mix wet mixture into flour mix until evenly combined.",
+    "Spread batter over pears.",
+    "Bake at 350 for 45-50 min.",
+    "Let cool for 10 min, then invert onto plate.",
+    "CONSUME."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-strawberry-cake",
+   "title": "Strawberry Cake",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "baking",
+    "cake",
+    "celebration"
+   ],
+   "servings": 12,
+   "time": "",
+   "ingredients": [
+    "## Strawberry Puree",
+    "1 lb fresh strawberries, rinsed and hulled",
+    "## Cake",
+    "2 ½ c cake flour",
+    "2 tsp baking powder",
+    "½ tsp baking soda",
+    "1 tsp salt",
+    "¾ c unsalted butter, room temp",
+    "1 ¾ c sugar",
+    "5 large egg whites, room temp",
+    "⅓ c sour cream, room temp",
+    "2 tsp vanilla extract",
+    "½ c whole milk, room temp",
+    "½ c reduced strawberry puree",
+    "## Frosting",
+    "1 c freeze dried strawberries",
+    "8 oz cream cheese, room temp",
+    "½ c unsalted butter, room temp",
+    "3 c powdered sugar",
+    "1-2 tbsp milk",
+    "1 tsp vanilla extract"
+   ],
+   "steps": [
+    "Puree 1 lb strawberries. Should be a little over 1 cup. Stirring occasionally, simmer the puree over med-low heat until you're left with ½ c or slightly more. This takes at least 25-35 min, but could take longer. Allow to cool completely before using in cake batter. (Make the day before and keep in fridge overnight.)",
+    "Preheat oven to 350F. Grease 2 9 in round cake pans, line with parchment paper, then grease parchment paper.",
+    "Whisk cake flour, baking powder, baking soda, and salt. Set aside.",
+    "Using a mixer, beat the butter and sugar until smooth and creamed, about 2 min. Beat in egg whites on high speed until combined, about 2 min. Beat in sour cream and vanilla.",
+    "On low speed add in dry ingredients until JUST incorporated. Slowly pour in milk, do not overmix.",
+    "Whisk in ½ c room temp reduced strawberry puree.",
+    "Pour into cake pans. Bake for 24-25 min. Allow to cool completely on a wire rack.",
+    "Frosting: blend freeze-dried strawberries into a powdery crumb. Should have ½ c crumbs. Set aside. In a large bowl beat the cream cheese on high for 1 min until completely smooth and creamy. Beat in butter. Add powdered sugar, strawberry powder, 1 tbsp milk, vanilla and beat on med-hi speed until combined. Add 1 more tbsp milk to slightly thin out if desired."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-coconut-cake",
+   "title": "Coconut Cake",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "baking",
+    "cake",
+    "celebration"
+   ],
+   "servings": 12,
+   "time": "",
+   "ingredients": [
+    "## Cake",
+    "2.5 c cake flour (spooned into cup, leveled with a knife)",
+    "1 tsp salt",
+    "2 tsp baking powder",
+    "½ tsp baking soda",
+    "6 oz unsalted butter, softened to room temp",
+    "1 ⅔ c sugar",
+    "5 large egg whites, room temp",
+    "½ c sour cream, room temp",
+    "2 tsp vanilla extract",
+    "1 tsp coconut extract",
+    "1 c coconut milk",
+    "1 c sweetened shredded coconut",
+    "## Frosting",
+    "1 c unsalted butter, softened to room temp",
+    "8 oz cream cheese, softened to room temp",
+    "5 c powdered sugar",
+    "¾ tsp vanilla extract",
+    "¾ tsp coconut extract",
+    "⅛ tsp salt",
+    "2 c sweetened shredded coconut",
+    "1-2 tbsp coconut milk"
+   ],
+   "steps": [
+    "Preheat oven to 350F.",
+    "Grease 3 7-inch cake pans, layer bottom with parchment paper, then grease that.",
+    "Combine flour, baking powder, baking soda, and salt.",
+    "In a separate bowl combine butter and sugar until smooth and creamy.",
+    "Add egg whites and mix.",
+    "Add sour cream, vanilla extract, coconut extract and mix.",
+    "Slowly add dry ingredients and coconut milk, mix well.",
+    "Add shredded coconut and combine.",
+    "Pour evenly into cake pans.",
+    "Bake for 20-25 min.",
+    "Place on a wire rack to cool.",
+    "Frosting: add the butter and cream cheese to a bowl and mix until creamy and smooth.",
+    "Add the powdered sugar, coconut milk, vanilla extract, coconut extract, and salt (+ shredded coconut).",
+    "Assemble when ready!"
+   ],
+   "notes": "Feb '25: used regular flour and only 4 c powdered sugar.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-walnut-cake",
+   "title": "Walnut Cake",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "baking",
+    "cake",
+    "celebration"
+   ],
+   "servings": 12,
+   "time": "",
+   "ingredients": [
+    "## Cake",
+    "2.5 c cake flour (spooned into cup, leveled with a knife)",
+    "1 tsp salt",
+    "2 tsp baking powder",
+    "½ tsp baking soda",
+    "6 oz unsalted butter, softened to room temp",
+    "1 ⅔ c sugar",
+    "5 large egg whites, room temp",
+    "1 c sour cream, room temp",
+    "2 tsp vanilla extract",
+    "1 tsp coconut extract",
+    "1 c finely chopped walnuts",
+    "splash of milk",
+    "## Frosting",
+    "¾ c unsalted butter, softened to room temp",
+    "8 oz cream cheese, softened to room temp",
+    "3 ½ c powdered sugar",
+    "1 tsp vanilla extract",
+    "lil bit of salt",
+    "splash of milk",
+    "¼ c finely chopped walnuts"
+   ],
+   "steps": [
+    "Preheat oven to 350F.",
+    "Grease 3 7-inch cake pans, layer bottom with parchment paper, then grease that.",
+    "Combine flour, baking powder, baking soda, and salt.",
+    "In a separate bowl combine butter and sugar until smooth and creamy.",
+    "Add egg whites and mix.",
+    "Add sour cream, vanilla extract, coconut extract and mix.",
+    "Slowly add dry ingredients and milk, mix well.",
+    "Add walnuts and combine.",
+    "Pour evenly into cake pans (~3 ladles full each).",
+    "Bake for 20-25 min.",
+    "Cool in pans for 10 min, then flip out onto wire rack to cool.",
+    "Frosting: add the butter and cream cheese to a bowl and mix until creamy and smooth.",
+    "Add the powdered sugar, milk, vanilla extract, and salt (+ walnuts).",
+    "Assemble when ready!"
+   ],
+   "notes": "Apr '25: adapted Emily's coconut cake recipe to make walnut cake instead. Turned out really good!",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-brown-butter-upside-down-cherry-cornmeal",
+   "title": "Brown Butter Upside Down Cherry Cornmeal Cake",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "baking",
+    "cake",
+    "summer"
+   ],
+   "servings": 8,
+   "time": "",
+   "ingredients": [
+    "## Cake",
+    "1 ⅓ c flour, spooned into cup and leveled off",
+    "½ c cornmeal",
+    "1 ½ tsp baking powder",
+    "¼ tsp baking soda",
+    "½ c unsalted butter, softened",
+    "¾ c sugar",
+    "2 large eggs",
+    "¾ tsp vanilla extract",
+    "¼ tsp almond extract",
+    "¾ c whole buttermilk",
+    "## Topping",
+    "4 tbsp unsalted butter",
+    "⅓ c packed brown sugar",
+    "2 tbsp balsamic vinegar",
+    "⅛ tsp salt",
+    "1 ¼ lb cherries"
+   ],
+   "steps": [
+    "Make the topping: in a 10-11 inch cast iron skillet combine the butter, brown sugar, vinegar, and salt over med heat. Stir until the butter melts and sugar dissolves.",
+    "Increase the heat to high, add the cherries and bring to a boil for 30 s. Remove skillet from heat.",
+    "Preheat oven to 350F.",
+    "Make the cake: combine dry ingredients in a bowl.",
+    "In a separate bowl combine butter and sugar on med-high speed until light and fluffy.",
+    "Add eggs one at a time, beating well after each addition.",
+    "Beat in vanilla and almond extracts.",
+    "With the mixer on low, add ⅓ of dry mixture and mix until just combined.",
+    "Add in half of buttermilk, mix, ⅓ dry, mix, ½ buttermilk, mix, ⅓ dry, mix.",
+    "Spoon batter over cherries.",
+    "Place skillet on a baking sheet in oven, bake until top is set and golden brown, ~45 min.",
+    "Cool on wire rack for 15 min.",
+    "Flip!"
+   ],
+   "notes": "Aug '25: gorgeous and SO good fresh + warm!\nI had 5 tbsp butter left so that's what I used. I browned the butter first, then added the rest (the sugar never really dissolved). I pre-cut and pitted enough cherries to fill the pan face down, and flipped all the cherries so they were face down.",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-reese-s-easter-eggs",
+   "title": "Reese's Easter Eggs",
+   "source": "",
+   "url": "",
+   "category": "Dessert",
+   "tags": [
+    "no bake",
+    "sweet",
+    "holiday"
+   ],
+   "servings": 10,
+   "time": "",
+   "ingredients": [
+    "⅔ c natural runny peanut butter",
+    "2 tbsp maple syrup",
+    "⅓ c almond flour",
+    "⅔ c chocolate chips",
+    "2 tsp coconut oil"
+   ],
+   "steps": [
+    "In a large bowl combine peanut butter, syrup and almond flour.",
+    "Scoop a large tablespoon and form into egg shapes.",
+    "Place on a dish lined with parchment paper and freeze for min 30 min.",
+    "Melt chocolate chips and coconut oil until smooth.",
+    "Dip eggs to fully coat.",
+    "Refrigerate to set chocolate."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-horchata",
+   "title": "Horchata",
+   "source": "",
+   "url": "",
+   "category": "Drinks",
+   "tags": [
+    "drink",
+    "make ahead",
+    "mexican"
+   ],
+   "servings": 8,
+   "time": "",
+   "ingredients": [
+    "1 c rice",
+    "8 c water",
+    "2 cinnamon sticks",
+    "12 oz evaporated milk",
+    "12 oz condensed milk",
+    "½ tsp vanilla",
+    "sugar, to taste",
+    "rum (optional)"
+   ],
+   "steps": [
+    "Wash and drain rice. Add to jar with 4 c water and cinnamon sticks (snap in half). Refrigerate overnight.",
+    "Remove cinnamon sticks.",
+    "Blend rice in 2 batches. Puree until smooth and paste-like (4 min).",
+    "Strain mixture, repeat with other half.",
+    "Stir in milks and vanilla (taste and add sugar as needed).",
+    "Add rum as needed!"
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-horchata-syrup",
+   "title": "Horchata Syrup",
+   "source": "",
+   "url": "",
+   "category": "Drinks",
+   "tags": [
+    "syrup",
+    "coffee"
+   ],
+   "servings": 16,
+   "time": "",
+   "ingredients": [
+    "2 ¼ c water",
+    "1 ¼ c sugar",
+    "¾ c uncooked white rice",
+    "6 cinnamon sticks",
+    "1 ½ tbsp vanilla extract",
+    "pinch of salt"
+   ],
+   "steps": [
+    "In a med pan, toast rice for 2 min on low-med heat.",
+    "Add water, sugar, cinnamon sticks and salt.",
+    "Simmer over med heat, stir to dissolve sugar.",
+    "Reduce heat to low and simmer 15-20 min.",
+    "Remove from heat and add vanilla.",
+    "Strain."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-salted-caramel-simple-syrup",
+   "title": "Salted Caramel Simple Syrup",
+   "source": "",
+   "url": "",
+   "category": "Drinks",
+   "tags": [
+    "syrup",
+    "coffee"
+   ],
+   "servings": 16,
+   "time": "",
+   "ingredients": [
+    "1 ½ c sugar",
+    "3 c water",
+    "2 tsp vanilla",
+    "½ tsp sea salt"
+   ],
+   "steps": [
+    "In a med saucepan over med/high heat, add sugar and 1 ½ c water.",
+    "Stir to dissolve, then occasionally, until rolling boil.",
+    "Stop stirring and let boil until it turns amber color (20-45 min).",
+    "Heat remaining water.",
+    "As soon as amber color is reached, remove from heat and add remaining hot water.",
+    "Stir to combine.",
+    "Add vanilla and salt."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-banana-bread-syrup",
+   "title": "Banana Bread Syrup",
+   "source": "",
+   "url": "",
+   "category": "Drinks",
+   "tags": [
+    "syrup",
+    "coffee"
+   ],
+   "servings": 12,
+   "time": "",
+   "ingredients": [
+    "2 tbsp butter",
+    "1 very ripe banana",
+    "½ c brown sugar",
+    "1 c water",
+    "cinnamon, nutmeg",
+    "1 tsp vanilla"
+   ],
+   "steps": [
+    "Melt butter and cook with mashed banana.",
+    "Add brown sugar and cook until caramelized.",
+    "Add water and spices, simmer for 10 min.",
+    "Remove from heat, add in vanilla.",
+    "Let cool, then blend!"
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  },
+  {
+   "id": "pdf-brown-sugar-rosemary-syrup",
+   "title": "Brown Sugar Rosemary Syrup",
+   "source": "",
+   "url": "",
+   "category": "Drinks",
+   "tags": [
+    "syrup",
+    "coffee"
+   ],
+   "servings": 12,
+   "time": "",
+   "ingredients": [
+    "1 ½ c brown sugar",
+    "2 c water",
+    "2 sprigs rosemary",
+    "1 ½ tsp vanilla extract",
+    "pinch salt"
+   ],
+   "steps": [
+    "Combine brown sugar and water in a pot and boil, stirring continuously.",
+    "Once water boils, add rosemary and let simmer for 3 min.",
+    "Remove from heat and remove rosemary sprigs.",
+    "Stir in vanilla and salt.",
+    "Let cool."
+   ],
+   "notes": "",
+   "origin": "pdf",
+   "log": []
+  }
+ ]
+}
